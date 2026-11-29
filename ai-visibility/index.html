@@ -368,6 +368,20 @@ h1,h2,h3{line-height:1.12}
 .layers li{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14.5px;color:var(--muted)}
 .layers b{color:var(--amber);font-size:12.5px;letter-spacing:.1em;margin-right:4px}
 .allthree{margin:28px 0 0;font:italic 400 22px/1.35 var(--serif);color:var(--amber-dk)}
+
+.pk .for{border-top:1px solid var(--line);padding-top:10px;font-size:15px}
+.pk .for b{font:700 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--amber-dk);display:block;margin-bottom:2px}
+.pk .btn{margin-top:auto;align-self:flex-start}
+.pk .tag{background:var(--amber)}
+.sform{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;background:var(--paper);border:2px solid var(--line);border-radius:18px;padding:24px}
+@media (max-width:620px){.sform{grid-template-columns:1fr}}
+.sform .full{grid-column:1/-1}
+.sform .row{display:flex;flex-direction:column;gap:6px;min-width:0}
+.sform label{font-weight:700;font-size:14.5px}.sform label span{font-weight:400;color:var(--muted)}
+.sform input,.sform select,.sform textarea{font:16px var(--sans);color:var(--ink);background:#fff;border:1.5px solid #cdbfab;border-radius:10px;padding:11px 12px;width:100%;box-sizing:border-box}
+.sform input:focus,.sform select:focus,.sform textarea:focus{outline:3px solid var(--amber-lt);outline-offset:1px;border-color:var(--amber)}
+.sform .hp{position:absolute;left:-9999px}
+.sform button{border:0;cursor:pointer;font:700 16px var(--sans)}
 </style>
 </head>
 <body>
@@ -390,61 +404,49 @@ h1,h2,h3{line-height:1.12}
     <p class="lead">People search Google, ask questions, and now ask AI tools like ChatGPT who to hire. We make sure your business shows up in all three places, without ads or daily posting.</p>
     <ul class="layers" aria-label="Three ways customers look for you">
       <li><b>SEO</b> Found in search results</li>
-      <li><b>AEO</b> The direct answer to a question</li>
       <li><b>GEO</b> Recommended by AI tools</li>
+      <li><b>AEO</b> The direct answer to a question</li>
     </ul>
     <div class="ctas" style="margin-top:28px"><a href="#score" class="btn btn-amber">Get my free Get Found Score</a><a href="https://calendly.com/28co/discovery" target="_blank" rel="noopener" class="btn btn-ghost">Book a scoping call</a></div>
   </div>
   <figure class="ask" aria-label="Examples of what people ask AI, and who gets named">
   <div class="ask-top"><span class="kind" aria-hidden="true"></span><div class="dots" role="tablist" aria-label="Examples">
     <button type="button" role="tab" aria-selected="true" aria-label="Example 1: Searching Google" data-i="0"></button>
-    <button type="button" role="tab" aria-selected="false" aria-label="Example 2: Asking a question" data-i="1"></button>
-    <button type="button" role="tab" aria-selected="false" aria-label="Example 3: Asking ChatGPT" data-i="2"></button>
-    <button type="button" role="tab" aria-selected="false" aria-label="Example 4: Asking AI for help" data-i="3"></button>
+    <button type="button" role="tab" aria-selected="false" aria-label="Example 2: Asking ChatGPT" data-i="1"></button>
+    <button type="button" role="tab" aria-selected="false" aria-label="Example 3: Asking AI for help" data-i="2"></button>
+    <button type="button" role="tab" aria-selected="false" aria-label="Example 4: Asking a question" data-i="3"></button>
   </div></div>
   <div class="stack">
   <div class="slide on" data-kind="Searching Google · SEO">
     <div class="q"><span class="who">You asked</span>Who's the best HVAC company near me?</div>
     <div class="a"><span class="who">AI answer</span><p>Here are three well-reviewed options nearby:</p><ol><li><b>A competitor</b><span>4.8 stars, clear service pages</span></li><li><b>Another competitor</b><span>Listed on Google and Bing, consistent hours</span></li><li class="blank"><b>Your business?</b><span>Not mentioned</span></li></ol></div>
   </div>
-  <div class="slide" data-kind="Asking a question · AEO" aria-hidden="true">
-    <div class="q"><span class="who">You asked</span>What does a fractional COO do?</div>
-    <div class="a"><span class="who">AI answer</span><p>A fractional COO leads a company's operations part time: priorities, systems and accountability. Sources:</p><ol><li><b>A competitor's article</b><span>Answers the question in the first line</span></li><li><b>A national directory</b><span>Lists the service clearly</span></li><li class="blank"><b>Your website?</b><span>Not cited</span></li></ol></div>
-  </div>
-  <div class="slide" data-kind="Asking ChatGPT · GEO" aria-hidden="true">
+  <div class="slide" aria-hidden="true" data-kind="Asking ChatGPT · GEO">
     <div class="q"><span class="who">You asked</span>I own a $3 million business and everything still runs through me. Who can help?</div>
     <div class="a"><span class="who">AI answer</span><p>You may need an operations consultant or a fractional COO. Firms that do this work:</p><ol><li><b>A competitor</b><span>Describes owner dependency on its site</span></li><li><b>Another competitor</b><span>Named in articles and reviews</span></li><li class="blank"><b>Your business?</b><span>Not mentioned</span></li></ol></div>
   </div>
-  <div class="slide" data-kind="Asking AI for help · GEO" aria-hidden="true">
+  <div class="slide" aria-hidden="true" data-kind="Asking AI for help · GEO">
     <div class="q"><span class="who">You asked</span>My lower back hurts after sitting at a desk all day. Who should I see?</div>
     <div class="a"><span class="who">AI answer</span><p>A chiropractor or physical therapist can help. Well-reviewed options nearby:</p><ol><li><b>A competitor</b><span>Explains the conditions it treats</span></li><li><b>Another competitor</b><span>Clear booking and reviews</span></li><li class="blank"><b>Your practice?</b><span>Not mentioned</span></li></ol></div>
+  </div>
+  <div class="slide" aria-hidden="true" data-kind="Asking a question · AEO">
+    <div class="q"><span class="who">You asked</span>What does a fractional COO do?</div>
+    <div class="a"><span class="who">AI answer</span><p>A fractional COO leads a company's operations part time: priorities, systems and accountability. Sources:</p><ol><li><b>A competitor's article</b><span>Answers the question in the first line</span></li><li><b>A national directory</b><span>Lists the service clearly</span></li><li class="blank"><b>Your website?</b><span>Not cited</span></li></ol></div>
   </div>
   </div>
   <figcaption>Illustration. The free Get Found Score shows who AI names for your business today.</figcaption>
 </figure>
 </div></section>
 
-<section class="bg-paper" aria-labelledby="shift-h"><div class="wrap">
-  <div class="eyebrow">What changed</div>
-  <h2 id="shift-h" class="h2">SEO isn't enough anymore.</h2>
-  <p class="lead" style="font-size:18px">People now ask AI who to hire and what to do, and AI doesn't show a page of ten links. It names two or three businesses and quotes one answer. Wherever you are today, there's a layer you're probably missing.</p>
-  <div class="three">
-    <div><b>You invested in SEO.</b><p>Good, it still matters. But search changed again, and ranking on Google no longer means AI will name you.</p></div>
-    <div><b>You know SEO, but not GEO.</b><p>GEO is how ChatGPT, Perplexity and Google's AI decide which businesses to recommend by name. Without it, you're not on the list.</p></div>
-    <div><b>You know SEO and GEO, but not AEO.</b><p>AEO makes your page the direct answer to the questions customers ask. Without it, AI quotes someone else's page.</p></div>
+<section class="navy" aria-labelledby="trio-h"><div class="wrap">
+  <div class="eyebrow">Three ways to be found</div>
+  <h2 id="trio-h" class="h2" style="color:var(--cream)">Get found. Get cited. Be the answer.</h2>
+  <div class="trio">
+    <div><span class="k">SEO</span><b>Get found</b><p>Show up when people search Google and Bing.</p><p class="do">We fix titles, speed and structure, and set up your Google Business Profile and Bing.</p></div>
+    <div><span class="k">GEO</span><b>Get cited</b><p>ChatGPT, Perplexity and Google AI name you as a source.</p><p class="do">We make your business facts consistent everywhere and your pages readable by AI.</p></div>
+    <div><span class="k">AEO</span><b>Be the answer</b><p>Your page gives the direct answer search and AI pull out.</p><p class="do">We write answer-first copy, FAQ blocks and the structured data behind them.</p></div>
   </div>
-  <p class="allthree">You need all three. That's what a Get Found setup puts in place.</p>
-</div></section>
-
-<section aria-labelledby="ways-h"><div class="wrap">
-  <div class="eyebrow">How customers ask</div>
-  <h2 id="ways-h" class="h2">People don't always know what to search for.</h2>
-  <p class="lead" style="font-size:18px">Some search Google for a service by name. Some ask a question and want a direct answer. More and more just describe what they're dealing with to an AI tool and let it tell them who can help. Your business needs to show up all three ways.</p>
-  <div class="ways">
-    <article><div class="lay"><b>They search Google</b><span>SEO</span></div><div class="bub">plumber near me open now</div><div class="rep">Shows the businesses search can find and trust. <b>Is yours one of them?</b></div><p class="x">They know what they need. You need to show up when they look.</p></article>
-    <article><div class="lay"><b>They ask a question</b><span>AEO</span></div><div class="bub">What does a fractional COO do?</div><div class="rep">Answers directly, quoting the clearest source. <b>Is it your website?</b></div><p class="x">They're learning. The business that answers best earns the click and the trust.</p></article>
-    <article><div class="lay"><b>They ask AI for help</b><span>GEO</span></div><div class="bub">I own a $3M business and I can't step away. Who can help?</div><div class="rep">Recommends the businesses that clearly describe who they help and how. <b>Are you named?</b></div><p class="x">They tell ChatGPT or Google's AI what they're dealing with. AI recommends the businesses that clearly explain who they help, even when the person doesn't know what the professional is called.</p></article>
-  </div>
+  <p class="honest">This doesn't replace ads or social for everyone. It makes every other channel work harder, because people who look you up find a clear answer.</p>
 </div></section>
 
 <section class="bg-sand" aria-labelledby="you-h"><div class="wrap two">
@@ -462,27 +464,40 @@ h1,h2,h3{line-height:1.12}
   </ul>
 </div></section>
 
-<section class="navy" aria-labelledby="trio-h"><div class="wrap">
-  <div class="eyebrow">Three ways to be found</div>
-  <h2 id="trio-h" class="h2" style="color:var(--cream)">Get found. Be the answer. Get cited.</h2>
-  <div class="trio">
-    <div><span class="k">SEO</span><b>Get found</b><p>Show up when people search Google and Bing.</p><p class="do">We fix titles, speed and structure, and set up your Google Business Profile and Bing.</p></div>
-    <div><span class="k">AEO</span><b>Be the answer</b><p>Your page gives the direct answer search and AI pull out.</p><p class="do">We write answer-first copy, FAQ blocks and the structured data behind them.</p></div>
-    <div><span class="k">GEO</span><b>Get cited</b><p>ChatGPT, Perplexity and Google AI name you as a source.</p><p class="do">We make your business facts consistent everywhere and your pages readable by AI.</p></div>
+<section class="bg-paper" aria-labelledby="shift-h"><div class="wrap">
+  <div class="eyebrow">What changed</div>
+  <h2 id="shift-h" class="h2">SEO isn't enough anymore.</h2>
+  <p class="lead" style="font-size:18px">People now ask AI who to hire and what to do, and AI doesn't show a page of ten links. It names two or three businesses and quotes one answer. Wherever you are today, there's a layer you're probably missing.</p>
+  <div class="three">
+    <div><b>You invested in SEO.</b><p>Good, it still matters. But search changed again, and ranking on Google no longer means AI will name you.</p></div>
+    <div><b>You know SEO, but not GEO.</b><p>GEO is how ChatGPT, Perplexity and Google's AI decide which businesses to recommend by name. Without it, you're not on the list.</p></div>
+    <div><b>You know SEO and GEO, but not AEO.</b><p>AEO makes your page the direct answer to the questions customers ask. Without it, AI quotes someone else's page.</p></div>
   </div>
-  <p class="honest">This doesn't replace ads or social for everyone. It makes every other channel work harder, because people who look you up find a clear answer.</p>
+  <p class="allthree">You need all three. That's what a Get Found setup puts in place.</p>
+  <div class="ctas" style="margin-top:24px"><a href="#scope" class="btn btn-amber">Find your starting point</a><a href="#score" class="btn btn-ghost">Get my free Get Found Score</a></div>
+</div></section>
+
+<section aria-labelledby="ways-h"><div class="wrap">
+  <div class="eyebrow">How customers ask</div>
+  <h2 id="ways-h" class="h2">People don't always know what to search for.</h2>
+  <p class="lead" style="font-size:18px">Some search Google for a service by name. Some ask a question and want a direct answer. More and more just describe what they're dealing with to an AI tool and let it tell them who can help. Your business needs to show up all three ways.</p>
+  <div class="ways">
+    <article><div class="lay"><b>They search Google</b><span>SEO</span></div><div class="bub">plumber near me open now</div><div class="rep">Shows the businesses search can find and trust. <b>Is yours one of them?</b></div><p class="x">They know what they need. You need to show up when they look.</p></article>
+    <article><div class="lay"><b>They ask AI for help</b><span>GEO</span></div><div class="bub">I own a $3M business and I can't step away. Who can help?</div><div class="rep">Recommends the businesses that clearly describe who they help and how. <b>Are you named?</b></div><p class="x">They tell ChatGPT or Google's AI what they're dealing with. AI recommends the businesses that clearly explain who they help, even when the person doesn't know what the professional is called.</p></article>
+    <article><div class="lay"><b>They ask a question</b><span>AEO</span></div><div class="bub">What does a fractional COO do?</div><div class="rep">Answers directly, quoting the clearest source. <b>Is it your website?</b></div><p class="x">They're learning. The business that answers best earns the click and the trust.</p></article>
+  </div>
 </div></section>
 
 <section class="bg-sand" aria-labelledby="get-h"><div class="wrap">
   <div class="eyebrow">What you get</div>
   <h2 id="get-h" class="h2">One setup. Built to keep working.</h2>
   <div class="tbl" style="margin:0 0 32px"><table>
-    <caption>SEO, AEO and GEO at a glance</caption>
+    <caption>SEO, GEO and AEO at a glance</caption>
     <thead><tr><th scope="col"></th><th scope="col">Plain promise</th><th scope="col">What it means</th><th scope="col">What we do</th></tr></thead>
     <tbody>
       <tr><th scope="row">SEO</th><td>Get found</td><td>Show up when people search Google and Bing</td><td>Titles, speed, structure, Google Business Profile, Bing setup</td></tr>
-      <tr><th scope="row">AEO</th><td>Be the answer</td><td>Your page gives the direct answer search and AI pull out</td><td>Answer-first copy, FAQ blocks, FAQ and service schema</td></tr>
       <tr><th scope="row">GEO</th><td>Get cited</td><td>ChatGPT, Perplexity and Google AI name you as a source</td><td>Consistent business facts, citations, reviews, AI-readable pages</td></tr>
+      <tr><th scope="row">AEO</th><td>Be the answer</td><td>Your page gives the direct answer search and AI pull out</td><td>Answer-first copy, FAQ blocks, FAQ and service schema</td></tr>
     </tbody>
   </table></div>
 
@@ -507,16 +522,41 @@ h1,h2,h3{line-height:1.12}
   </ol>
 </div></section>
 
-<section class="bg-paper" aria-labelledby="pk-h"><div class="wrap">
-  <div class="eyebrow">Packages</div>
+<section class="bg-paper" aria-labelledby="pk-h" id="packages"><div class="wrap">
+  <div class="eyebrow">Our Get Found packages</div>
   <h2 id="pk-h" class="h2">Pick your starting point.</h2>
+  <p class="lead" style="font-size:18px">Every package makes your pages answer-ready (AEO). Choose based on where your site is today.</p>
   <div class="pk">
-    <div><span class="tag">Get Found</span><b>GEO Setup</b><p>AI visibility: readable pages, structured data, listings and citations.</p></div>
-    <div><span class="tag">Get Found</span><b>SEO + GEO Setup</b><p>Everything in GEO Setup, plus search foundations and your Google Business Profile.</p></div>
-    <div><span class="tag">Get Found</span><b>SEO + GEO + Content Setup</b><p>Everything above, plus blog posts and up to two new service pages.</p></div>
+    <div><span class="tag">Tier 1</span><b>GEO Setup</b><p>AI visibility: readable pages, structured data, listings and citations.</p><p class="for"><b>For you if</b> you've invested in SEO recently, you're showing up on Google, and now you want AI tools to recommend you too.</p><a href="#scope" data-tier="Tier 1: GEO Setup" class="btn btn-ghost">Get started</a></div>
+    <div><span class="tag">Tier 2</span><b>SEO + GEO Setup</b><p>Everything in GEO Setup, plus search foundations and your Google Business Profile.</p><p class="for"><b>For you if</b> you've never had SEO or GEO done, or your SEO is out of date, and you want to be found in search and recommended by AI.</p><a href="#scope" data-tier="Tier 2: SEO + GEO Setup" class="btn btn-amber">Get started</a></div>
+    <div><span class="tag">Tier 3</span><b>SEO + GEO + Content Setup</b><p>Everything in Tier 2, plus blog posts and up to two new service pages.</p><p class="for"><b>For you if</b> you need the foundations plus new pages and posts that answer what your customers are asking, so there's more for search and AI to find.</p><a href="#scope" data-tier="Tier 3: SEO + GEO + Content Setup" class="btn btn-ghost">Get started</a></div>
   </div>
-  <p class="note">Answer-ready pages (AEO) are part of every setup. Setups cover sites up to about 10 pages; bigger sites are scoped. After setup, Stay Found plans keep you visible as search and AI keep changing.</p>
-  <div class="ctas" style="margin-top:20px"><a href="https://calendly.com/28co/discovery" target="_blank" rel="noopener" class="btn btn-amber">Book a scoping call</a></div>
+  <p class="note">Each package covers sites up to 10 pages. Bigger sites are scoped accordingly. After setup, Stay Found plans keep you visible as search and AI keep changing.</p>
+</div></section>
+
+<section class="bg-sand" id="scope" aria-labelledby="sc-h"><div class="wrap two">
+  <div>
+    <div class="eyebrow">No call needed to start</div>
+    <h2 id="sc-h" class="h2">Request your Get Found plan.</h2>
+    <p class="lead" style="font-size:18px">Tell us about your business and your site. We'll send back the starting point we recommend and what it includes. If you'd like to talk it through, we'll book a short call from there.</p>
+    <p class="note" style="margin-top:12px">Takes about two minutes.</p>
+  </div>
+  <form class="sform" name="get-found-plan" method="POST" action="/ai-visibility/thanks/" data-netlify="true" netlify-honeypot="company_url">
+    <input type="hidden" name="form-name" value="get-found-plan">
+    <p class="hp"><label>Leave this empty <input name="company_url"></label></p>
+    <div class="row"><label for="gf-name">Your name</label><input id="gf-name" name="name" required autocomplete="name"></div>
+    <div class="row"><label for="gf-email">Email</label><input id="gf-email" name="email" type="email" required autocomplete="email"></div>
+    <div class="row"><label for="gf-biz">Business name</label><input id="gf-biz" name="business" required autocomplete="organization"></div>
+    <div class="row"><label for="gf-site">Website</label><input id="gf-site" name="website" type="url" placeholder="https://" required></div>
+    <div class="row full"><label for="gf-what">What does your business do, and who do you serve?</label><textarea id="gf-what" name="what_you_do" rows="3" required></textarea></div>
+    <div class="row"><label for="gf-pages">About how many pages is your site?</label><select id="gf-pages" name="pages" required><option value="">Choose one</option><option>1 to 5</option><option>6 to 10</option><option>11 to 25</option><option>More than 25</option><option>Not sure</option></select></div>
+    <div class="row"><label for="gf-lines">How many services or products do you offer?</label><select id="gf-lines" name="service_lines" required><option value="">Choose one</option><option>1 to 2</option><option>3 to 5</option><option>6 to 10</option><option>More than 10</option></select></div>
+    <div class="row"><label for="gf-seo">When was your SEO last done?</label><select id="gf-seo" name="last_seo" required><option value="">Choose one</option><option>Never</option><option>In the last 12 months</option><option>1 to 3 years ago</option><option>More than 3 years ago</option><option>Not sure</option></select></div>
+    <div class="row"><label for="gf-tier">Which starting point fits?</label><select id="gf-tier" name="starting_point"><option>Not sure yet</option><option>Tier 1: GEO Setup</option><option>Tier 2: SEO + GEO Setup</option><option>Tier 3: SEO + GEO + Content Setup</option></select></div>
+    <div class="row full"><label for="gf-goal">What's your number one goal?</label><select id="gf-goal" name="goal" required><option value="">Choose one</option><option>More calls and inquiries</option><option>Show up when people ask AI</option><option>Spend less on ads</option><option>Get ready to grow</option><option>Something else</option></select></div>
+    <div class="row full"><label for="gf-more">Anything else we should know? <span>(optional)</span></label><textarea id="gf-more" name="notes" rows="2"></textarea></div>
+    <div class="row full"><button type="submit" class="btn btn-amber">Send my details</button></div>
+  </form>
 </div></section>
 
 <section aria-labelledby="fq-h"><div class="wrap">
@@ -556,6 +596,9 @@ var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce
 function start(){if(reduce)return;clearInterval(timer);timer=setInterval(function(){show((i+1)%s.length)},4500);}
 d.forEach(function(b){b.addEventListener('click',function(){show(+b.getAttribute('data-i'));start();});});
 f.addEventListener('mouseenter',function(){clearInterval(timer)});f.addEventListener('mouseleave',start);start();})();
+</script>
+<script>
+document.querySelectorAll('a[data-tier]').forEach(function(a){a.addEventListener('click',function(){var s=document.getElementById('gf-tier');if(s)s.value=a.getAttribute('data-tier');});});
 </script>
 </body>
 </html>
