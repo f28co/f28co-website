@@ -30,7 +30,7 @@ F28 began in 2019 as F28 Agency, an operations and systems agency. Clients staye
 - [AI Readiness](https://f28co.com/ai-readiness/): AI governance consulting for small businesses (AI inventory, acceptable-use policy, data rules, approved tools, staff training), led by Fallon Scott, CPA, mapped to the NIST AI RMF
 - [Operations consulting and fractional COO](https://f28co.com/operations/): the four ways to work with F28 (Operational Assessment, Acceleration, Transformation, Leadership), the Dump, Evaluate, Document, Delegate framework, and the Four R's every Assessment produces (Remediation, Risks, Roadmap, Readiness)
 - [Fractional COO services](https://f28co.com/operations/fractional-coo/): three levels of operational leadership led by Fallon Scott, CPA: Executive Advisory, Fractional COO and Embedded COO
-- [AI visibility for local businesses](https://f28co.com/ai-visibility/): Get Found setups for SEO, AEO and GEO, so local service businesses are found on Google and named by ChatGPT, Perplexity and Google AI
+- [AI visibility for your business](https://f28co.com/ai-visibility/): Get Found setups for SEO, AEO and GEO, so businesses are found on Google, answer the questions customers ask, and get named by ChatGPT, Perplexity and Google AI
 - [Talent & Team](https://f28co.com/what-we-cover/talent-team/)
 - [Sales & Marketing](https://f28co.com/what-we-cover/sales-marketing/)
 - [Financial Management](https://f28co.com/what-we-cover/financial-management/)
