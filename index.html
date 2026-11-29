@@ -540,6 +540,54 @@ h1,h2,h3{line-height:1.12}
 .mnav .menu a:hover,.mnav .menu a[aria-current]{background:#f3e0cf}
 @media (max-width:760px){.mnav{gap:14px 18px}.mnav .menu{position:static;margin-top:8px;box-shadow:none}}
 </style>
+<style id="home2-css">
+.rust{background:#6e300c;color:#f5f1ea}.rust .eyebrow{color:#f3e0cf}.rust .h2{color:#f5f1ea}.rust .lead{color:#f3e0cf}
+.btn-cream{background:#f5f1ea;color:#6e300c}.btn-cream:hover{background:#fff8f0;color:#6e300c}
+.paths3{display:grid;grid-template-columns:1fr auto 1.1fr;gap:20px;align-items:stretch;margin-top:32px}
+@media (max-width:860px){.paths3{grid-template-columns:1fr}.paths3 .arrow{transform:rotate(90deg);justify-self:center}}
+.paths3 .k{display:block;font:700 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#9a4515;margin-bottom:12px}
+.goals,.start{background:#fbf9f5;color:#1b2433;border-radius:18px;padding:22px 24px}
+.goals ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.goals li{border:1.5px solid #d7c6b1;border-radius:999px;padding:6px 14px;font-weight:500;font-size:15px}
+.paths3 .arrow{align-self:center;font:600 40px var(--serif);color:#f3e0cf}
+.strip{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-wrap:wrap;gap:6px;counter-reset:s}
+.strip li{counter-increment:s;background:#1b2433;color:#f5f1ea;border-radius:10px;padding:8px 14px;font:600 18px var(--serif)}
+.strip li::before{content:counter(s) " ";font:700 12px var(--sans);color:#e8a06a;margin-right:4px}
+.strip li.e{background:#f3e0cf;color:#6e300c;font-style:italic;box-shadow:inset 0 0 0 2px #e8a06a}
+.start p{margin:0;color:#4f5869}
+.amp{margin:32px 0 0;font:italic 400 clamp(21px,2.4vw,26px)/1.4 var(--serif);color:#f3e0cf;max-width:60ch}
+.anote{margin:14px 0 0;color:#454d5d;max-width:80ch;font-size:15.5px}
+.roadmap .rk{display:block;font:700 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#e8a06a;margin-bottom:6px}
+.roadmap a{color:#e8a06a;font-weight:700}
+</style>
+<style id="rv-css">
+@media (prefers-reduced-motion:no-preference){
+.js-rv .rv{opacity:0;transform:translateY(28px);transition:opacity .75s cubic-bezier(.2,.7,.2,1),transform .75s cubic-bezier(.2,.7,.2,1)}
+.js-rv .rv.in{opacity:1;transform:none}
+}
+</style>
+<style id="uc-css">
+.uc{margin-top:30px;background:var(--paper);border:2px solid var(--line);border-radius:22px;padding:24px 28px;max-width:960px}
+.uc-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.uc-title{font:700 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+.uc-ctl{display:flex;align-items:center;gap:10px}
+.uc-ctl button{width:40px;height:40px;border-radius:50%;border:2px solid var(--ink);background:transparent;color:var(--ink);font:700 18px var(--sans);cursor:pointer}
+.uc-ctl button:hover{background:var(--ink);color:var(--cream)}
+.uc-ctl button:focus-visible,.uc-dots button:focus-visible{outline:3px solid var(--amber-lt);outline-offset:2px}
+.uc-count{font:700 14px var(--sans);color:var(--muted);min-width:44px;text-align:center;font-variant-numeric:tabular-nums}
+.uc-stack{display:grid}
+.uc-slide{grid-area:1/1;display:grid;grid-template-columns:1fr 1.3fr;gap:28px;align-items:start;visibility:hidden;opacity:0;transform:translateX(24px);transition:opacity .5s ease,transform .5s ease,visibility 0s linear .5s}
+.uc-slide.on{visibility:visible;opacity:1;transform:none;transition:opacity .5s ease,transform .5s ease}
+@media (max-width:760px){.uc-slide{grid-template-columns:1fr;gap:14px}}
+@media (prefers-reduced-motion:reduce){.uc-slide{transition:none;transform:none}}
+.uc .k{display:block;font:700 11.5px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--amber-dk);margin-bottom:6px}
+.uc-found b{font:600 clamp(22px,2.6vw,28px)/1.25 var(--serif);color:var(--ink)}
+.uc-next{border-left:3px solid var(--amber);padding-left:18px}
+.uc-next p{margin:0;font-size:18px;color:var(--muted)}
+.uc-dots{display:flex;gap:8px;margin-top:20px}
+.uc-dots button{width:10px;height:10px;border-radius:999px;border:0;padding:0;background:var(--line);cursor:pointer}
+.uc-dots button[aria-current]{background:var(--amber);width:26px}
+</style>
 </head>
 <body>
 <header><div class="wrap hd">
@@ -558,13 +606,14 @@ h1,h2,h3{line-height:1.12}
     <a href="/operations/#ways">Acceleration</a>
     <a href="/operations/#ways">Transformation</a>
     <a href="/operations/fractional-coo/">Fractional COO</a>
+    <a href="https://fallonscott.com/sop-suite.html">SOP Suite</a>
     <a href="/what-we-cover/">Partner network</a>
   </div></details>
   <details><summary>About</summary><div class="menu">
     <a href="/our-story/">Our story</a>
     <a href="/team/">Our team</a>
     <a href="https://fallonscott.com">Meet Fallon</a>
-    <a href="https://fallonscott.substack.com" target="_blank" rel="noopener">Insights</a>
+    <a href="https://fallonscott.substack.com/archive" target="_blank" rel="noopener">Insights</a>
   </div></details>
   <a href="https://calendly.com/28co/discovery" class="btn btn-amber" style="min-height:44px;padding:0 20px;font-size:15px" target="_blank" rel="noopener">Book a discovery call</a>
 </nav>
@@ -686,31 +735,28 @@ h1,h2,h3{line-height:1.12}
 
 <section aria-labelledby="approach-h"><div class="wrap">
   <div class="eyebrow">Our approach</div>
-  <h2 id="approach-h" class="h2">We look at the whole business. Not just the part we get paid to fix.</h2>
+  <h2 id="approach-h" class="h2" style="max-width:none">We look at the whole business.<br>Not just the part we get paid to fix.</h2>
   <p class="lead">An SEO agency looks for an SEO problem. An AI firm looks for something to automate. A recruiter looks for someone to hire. We come in without deciding the answer first. We map every function and the full client and employee journeys as one connected system, find the root cause, and turn it into one prioritized roadmap.</p>
   <p class="pull" style="font-size:clamp(22px,2.6vw,28px)">Diagnose first. Then the right expert, even when it isn't us.</p>
-  <div class="tbl uncover"><table>
-    <caption>What we uncover, and what happens next</caption>
-    <thead><tr><th scope="col">What we uncover</th><th scope="col">What happens next</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">The founder is the bottleneck</th><td>We build the operational infrastructure.</td></tr>
-      <tr><th scope="row">Not enough of the right leads</th><td>We fix conversion first, then visibility.</td></tr>
-      <tr><th scope="row">Employees using AI without guardrails</th><td>We assess readiness and put governance in place.</td></tr>
-      <tr><th scope="row">AI used in decisions about people, like screening candidates</th><td>We flag the governance, privacy and compliance needs and connect you with qualified specialists.</td></tr>
-      <tr><th scope="row">Systems that can't support the operation</th><td>We architect the solution and work with development partners.</td></tr>
-      <tr><th scope="row">A senior leadership gap</th><td>We bring in an executive search partner.</td></tr>
-      <tr><th scope="row">Preparing for a sale</th><td>We build transferability and connect you with valuation, M&amp;A and due diligence specialists.</td></tr>
-    </tbody>
-  </table></div>
-  <div class="mini-cake" role="list" aria-label="The F28 framework, in order">
-    <div role="listitem"><b>Dump</b><span>Get the work out of your head</span></div>
-    <div role="listitem" class="ic"><b>Evaluate</b><span>The professional layer: should this step exist? Is this the right way?</span></div>
-    <div role="listitem"><b>Document</b><span>Write down only what's worth keeping</span></div>
-    <div role="listitem"><b>Delegate</b><span>A person, a system or AI, with clear ownership</span></div>
+  <div class="uc" aria-roledescription="carousel" aria-label="Examples of what we uncover">
+    <div class="uc-top"><span class="uc-title">Examples of what we've uncovered</span><div class="uc-ctl"><button type="button" class="uc-prev" aria-label="Previous example">←</button><span class="uc-count" aria-live="polite">1 / 7</span><button type="button" class="uc-next-btn" aria-label="Next example">→</button></div></div>
+    <div class="uc-stack"><div class="uc-slide on" role="group" aria-roledescription="slide" aria-label="1 of 7"><div class="uc-found"><span class="k">What we found</span><b>The founder is the bottleneck.</b></div><div class="uc-next"><span class="k">What happened next</span><p>We remove the key-person risk. We document what lives in the founder's head, identify what needs to come off their plate, and build a delegation plan for what goes to people and what goes to automation.</p></div></div><div class="uc-slide" role="group" aria-roledescription="slide" aria-label="2 of 7"><div class="uc-found"><span class="k">What we found</span><b>Not enough of the right leads.</b></div><div class="uc-next"><span class="k">What happened next</span><p>We start with market research and ideal client alignment, fix conversion, then build visibility so the right people find you.</p></div></div><div class="uc-slide" role="group" aria-roledescription="slide" aria-label="3 of 7"><div class="uc-found"><span class="k">What we found</span><b>Employees are using AI without guardrails.</b></div><div class="uc-next"><span class="k">What happened next</span><p>We assess AI readiness and put practical governance in place: approved tools, what data can go into them and who reviews the output.</p></div></div><div class="uc-slide" role="group" aria-roledescription="slide" aria-label="4 of 7"><div class="uc-found"><span class="k">What we found</span><b>AI is making decisions about people, like screening candidates.</b></div><div class="uc-next"><span class="k">What happened next</span><p>We flag the governance, privacy and compliance needs and connect you with qualified specialists.</p></div></div><div class="uc-slide" role="group" aria-roledescription="slide" aria-label="5 of 7"><div class="uc-found"><span class="k">What we found</span><b>Systems can't support the operation.</b></div><div class="uc-next"><span class="k">What happened next</span><p>We architect the right solution and manage the build with our development partners.</p></div></div><div class="uc-slide" role="group" aria-roledescription="slide" aria-label="6 of 7"><div class="uc-found"><span class="k">What we found</span><b>A senior leadership gap, like a CEO, CMO or CFO.</b></div><div class="uc-next"><span class="k">What happened next</span><p>We bring in an executive search partner, with the role defined by what the business actually needs.</p></div></div><div class="uc-slide" role="group" aria-roledescription="slide" aria-label="7 of 7"><div class="uc-found"><span class="k">What we found</span><b>The owner is preparing for a sale.</b></div><div class="uc-next"><span class="k">What happened next</span><p>We build transferability into the operation and connect you with valuation, M&A and due diligence specialists.</p></div></div></div>
+    <div class="uc-dots"><button type="button" aria-label="Example 1" aria-current="true"></button><button type="button" aria-label="Example 2"></button><button type="button" aria-label="Example 3"></button><button type="button" aria-label="Example 4"></button><button type="button" aria-label="Example 5"></button><button type="button" aria-label="Example 6"></button><button type="button" aria-label="Example 7"></button></div>
   </div>
-  <p style="margin-top:18px"><a href="/operations/#how" class="cta-link">See how the framework works →</a></p>
 </div></section>
 
+<section class="rust" aria-labelledby="know-h"><div class="wrap">
+  <div class="eyebrow">Where every path starts</div>
+  <h2 id="know-h" class="h2">Freedom doesn't exist until what you know becomes a business asset.</h2>
+  <p class="lead">Your business runs on what's in your head and in the heads of a few key people. Whatever you want next, the first step is the same: get that knowledge out, then document and evaluate how the business actually runs. Everything else gets built on that.</p>
+  <div class="paths3">
+    <div class="goals"><span class="k">Whatever you want next</span><ul><li>Step back</li><li>Scale</li><li>Hire</li><li>Grow</li><li>Implement AI</li><li>Replace your tech</li><li>Sell or pass it on</li></ul></div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="start"><span class="k">It starts here</span><ol class="strip"><li>Dump</li><li class="e">Evaluate</li><li>Document</li><li>Delegate</li></ol><p>We turn individual knowledge into institutional knowledge, then evaluate every process, so your next step toward freedom, whatever it is, is the right one.</p></div>
+  </div>
+  <p class="amp">A new hire won't fix a broken process that hasn't been properly documented or evaluated.<br>Neither will AI. Both will inherit the inefficient process and amplify it.</p>
+  <div class="ctas" style="margin-top:28px"><a href="/operations/#how" class="btn btn-cream">See how we do it</a><a href="https://fallonscott.com/sop-suite.html" class="btn btn-line">Do it yourself with the SOP Suite</a></div>
+</div></section>
 <section class="bg-sand" aria-labelledby="exp-h"><div class="wrap">
   <div class="eyebrow">Our expertise</div>
   <h2 id="exp-h" class="h2">Five practices. One connected view of your business.</h2>
@@ -721,23 +767,24 @@ h1,h2,h3{line-height:1.12}
     <a href="/custom-platforms/"><b>Custom platforms</b><span>When off-the-shelf tools stop fitting, we architect what replaces them.</span><span class="go">Custom platforms →</span></a>
     <a href="/what-we-cover/succession-exit/"><b>Exit readiness</b><span>A business that can be stepped back from, passed on or sold.</span><span class="go">Exit readiness →</span></a>
   </div>
-  <div class="areas8" aria-label="The eight areas we audit">
-    <span class="lbl">The eight areas we audit:</span>
-    <a href="/operations/">Operations &amp; Process <span class="tag t-in">In-house</span></a>
-    <a href="/what-we-cover/talent-team/">Talent &amp; Team <span class="tag t-both">Both</span></a>
-    <a href="/what-we-cover/technology-security/">Technology &amp; Security <span class="tag t-both">Both</span></a>
-    <a href="/what-we-cover/sales-marketing/">Sales &amp; Marketing <span class="tag t-both">Both</span></a>
-    <a href="/what-we-cover/financial-management/">Financial Management <span class="tag t-both">Both</span></a>
-    <a href="/what-we-cover/succession-exit/">Succession &amp; Exit <span class="tag t-both">Both</span></a>
-    <a href="/what-we-cover/growth-capital-funding/">Growth Capital &amp; Funding <span class="tag t-p">Partner</span></a>
-    <a href="/what-we-cover/legal-risk-compliance/">Legal, Risk &amp; Compliance <span class="tag t-p">Partner</span></a>
+  <div class="areas8" aria-label="The eight areas we evaluate">
+    <span class="lbl">Every Operational Assessment evaluates eight areas:</span>
+    <a href="/operations/">Operations &amp; Process</a>
+    <a href="/what-we-cover/talent-team/">Talent &amp; Team</a>
+    <a href="/what-we-cover/technology-security/">Technology &amp; Security</a>
+    <a href="/what-we-cover/sales-marketing/">Sales &amp; Marketing</a>
+    <a href="/what-we-cover/financial-management/">Financial Management &amp; Processes</a>
+    <a href="/what-we-cover/succession-exit/">Succession &amp; Exit</a>
+    <a href="/what-we-cover/growth-capital-funding/">Growth Capital &amp; Funding</a>
+    <a href="/what-we-cover/legal-risk-compliance/">Legal, Risk &amp; Compliance</a>
   </div>
+  <p class="anote">We evaluate all eight. Our team implements the operations work, and when a finding calls for legal, financial or funding expertise, we bring in a vetted specialist.</p>
 </div></section>
 
 <section class="bg-paper" aria-labelledby="done-h"><div class="wrap">
   <div class="eyebrow">How the work gets done</div>
   <h2 id="done-h" class="h2">One roadmap. Three ways to carry it out.</h2>
-  <div class="roadmap"><b>One prioritized roadmap</b><p>What needs to change, in what order, why, and who should own it.</p></div>
+  <div class="roadmap"><span class="rk">From your Operational Assessment</span><b>One prioritized roadmap</b><p>What needs to change, in what order, why, and who should own it. <a href="/operations/#ways">What the Assessment covers →</a></p></div>
   <div class="do3">
     <div><span class="k">You implement</span><b>Your team runs it.</b><p>The roadmap is yours to keep and take anywhere.</p></div>
     <div><span class="k">We implement</span><b>Our team delivers it.</b><p>Through a targeted Acceleration or a full Transformation.</p></div>
@@ -807,7 +854,7 @@ h1,h2,h3{line-height:1.12}
     <a href="https://tally.so/r/3l4WDB" target="_blank" rel="noopener"><span class="k">2 minutes</span><b>Gap Assessment</b><span>Find the gap holding your business back most.</span></a>
     <a href="https://score.f28co.com/"><span class="k">30 seconds</span><b>Get Found Score</b><span>See whether Google and AI tools can find you.</span></a>
     <a href="https://fallonscott.com/built-to-transfer.html"><span class="k">Exit readiness</span><b>Is your business built to transfer?</b><span>What a buyer or successor would see today.</span></a>
-    <a href="https://fallonscott.substack.com" target="_blank" rel="noopener"><span class="k">Insights</span><b>Fallon's writing</b><span>Operations, AI and ownership, on Substack.</span></a>
+    <a href="https://fallonscott.substack.com/archive" target="_blank" rel="noopener"><span class="k">Insights</span><b>Fallon's writing</b><span>Operations, AI and ownership, on Substack.</span></a>
   </div>
   <h3 id="faq" style="font-size:clamp(26px,3vw,34px);margin:64px 0 18px">Questions owners ask us</h3>
 <div class="f28faq"><details><summary><h3>What does F28 &amp; Co. do?</h3></summary><p>F28 &amp; Co. is an operations consulting firm in Atlanta that builds the operating system a business runs on, so it can grow, get funded or sell without depending on its founder. Our team handles operations in-house and brings in vetted partners for specialist work such as legal, tax and funding.</p></details><details><summary><h3>What does the F in F28 stand for?</h3></summary><p>The F stands for freedom. We believe owners shouldn't have to sell their business to feel the freedom they built it for, and that freedom comes from strong, mature operations.</p></details><details><summary><h3>What size businesses does F28 work with?</h3></summary><p>F28 works with founder-led businesses at every stage, from pre-revenue founders to companies doing up to $100 million in revenue. A pre-revenue founder might have us document everything before they take their plan to investors and start hiring, so clear processes are in place from the start. A $2 million company whose founder is tired of running everything might start with an Operational Assessment, bring us in for an Acceleration to fix one thing, or add fractional operational leadership because they aren't ready for a full-time COO but don't have the time to build and execute the operational plan themselves. A company doing $10 to $50 million often needs two or three of these at once, such as a full Transformation with ongoing operational leadership. We also work alongside channel partners who bring us in for their clients. Fallon and our team scope every engagement to where your business is, so the work and the investment reflect your stage and what you need.</p></details><details><summary><h3>How is F28 different from other consulting firms?</h3></summary><p>We diagnose first, then bring in the right expert, even when it isn't us. Fallon Scott, CPA, brings the view of an auditor, an operator and a business owner, and F28 has delivered more than 60 operations engagements since 2019.</p></details><details><summary><h3>Why can't most small businesses be sold?</h3></summary><p>Most small businesses depend on their owner, and buyers pay for businesses that run without one. According to the Exit Planning Institute, 78% of business owners have no exit or succession plan.</p></details><details><summary><h3>What results has this approach produced?</h3></summary><p>At an all-inclusive wedding and event venue Fallon co-founded, revenue grew 11x in 12 months, and her time running it dropped from 60 to 80 hours a week to under 2 after the operation was rebuilt.</p></details><details><summary><h3>How do I get started with F28?</h3></summary><p>Take the 2-minute Gap Assessment or book a discovery call. We'll tell you where the biggest gap is and whether it's ours to fix or a partner's.</p></details><details><summary><h3>How do I know where to invest first?</h3></summary><p>Start with the free 2-minute Gap Assessment, or an Operational Assessment for the full picture. Either one shows which gap is holding the business back most, so your next investment moves the needle for your goals, whether our team does the work or a trusted partner does.</p></details></div>
@@ -829,6 +876,27 @@ h1,h2,h3{line-height:1.12}
 document.addEventListener('click',function(e){document.querySelectorAll('.mnav details[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});
 document.querySelectorAll('.mnav details').forEach(function(d){d.addEventListener('toggle',function(){if(d.open)document.querySelectorAll('.mnav details[open]').forEach(function(o){if(o!==d)o.removeAttribute('open')})})});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.mnav details[open]').forEach(function(d){d.removeAttribute('open');d.querySelector('summary').focus()})});
+</script>
+<script id="rv-js">
+(function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+document.documentElement.classList.add('js-rv');
+var els=[].slice.call(document.querySelectorAll('main section .wrap > *'));
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08,rootMargin:'0px 0px -6% 0px'});
+els.forEach(function(el){var sib=[].slice.call(el.parentNode.children).indexOf(el);el.style.transitionDelay=Math.min(sib,4)*90+'ms';el.classList.add('rv');io.observe(el)});
+setTimeout(function(){els.forEach(function(el){el.classList.add('in')})},4000);
+})();
+</script>
+<script id="uc-js">
+(function(){var r=document.querySelector('.uc');if(!r)return;var sl=[].slice.call(r.querySelectorAll('.uc-slide')),ds=[].slice.call(r.querySelectorAll('.uc-dots button')),c=r.querySelector('.uc-count'),i=0,t,paused=false;
+var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function go(n){i=(n+sl.length)%sl.length;sl.forEach(function(s,k){s.classList.toggle('on',k===i)});ds.forEach(function(d,k){if(k===i)d.setAttribute('aria-current','true');else d.removeAttribute('aria-current')});c.textContent=(i+1)+' / '+sl.length;}
+function start(){if(still)return;clearInterval(t);t=setInterval(function(){if(!paused)go(i+1)},6500)}
+r.querySelector('.uc-prev').addEventListener('click',function(){go(i-1);start()});
+r.querySelector('.uc-next-btn').addEventListener('click',function(){go(i+1);start()});
+ds.forEach(function(d,k){d.addEventListener('click',function(){go(k);start()})});
+r.addEventListener('mouseenter',function(){paused=true});r.addEventListener('mouseleave',function(){paused=false});
+r.addEventListener('focusin',function(){paused=true});r.addEventListener('focusout',function(){paused=false});
+start();})();
 </script>
 </body>
 </html>

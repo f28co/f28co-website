@@ -11,6 +11,3 @@
 /what-we-cover/operations-process   /operations/   301
 /what-we-cover/operations-process/*  /operations/   301
 
-# Temporary until Our Story is built
-/our-story           https://fallonscott.com/about          302
-/our-story/*         https://fallonscott.com/about          302
