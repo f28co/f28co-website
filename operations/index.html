@@ -286,6 +286,36 @@ footer{border-top:1px solid #2b3850;background:var(--ink);color:#d9dee8;font-siz
 .mnav .menu a:hover,.mnav .menu a[aria-current]{background:#f3e0cf}
 @media (max-width:760px){.mnav{gap:14px 18px}.mnav .menu{position:static;margin-top:8px;box-shadow:none}}
 </style>
+<style id="rv-css">
+@media (prefers-reduced-motion:no-preference){
+.js-rv .rv{opacity:0;transform:translateY(28px);transition:opacity .75s cubic-bezier(.2,.7,.2,1),transform .75s cubic-bezier(.2,.7,.2,1)}
+.js-rv .rv.in{opacity:1;transform:none}
+}
+</style>
+<style id="know-css">
+.rust{background:#6e300c;color:#f5f1ea}.rust .eyebrow{color:#f3e0cf}.rust .h2{color:#f5f1ea}.rust .lead{color:#f3e0cf}
+.k4{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:k}
+@media (max-width:980px){.k4{grid-template-columns:1fr 1fr}}@media (max-width:560px){.k4{grid-template-columns:1fr}}
+.k4 > li{background:#fbf9f5;color:#1b2433;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:12px;counter-increment:k}
+.k4 > li.ev{background:#f3e0cf;box-shadow:inset 0 0 0 3px #e8a06a}
+.k4 .kn{font:600 26px/1 'Fraunces',Georgia,serif}.k4 .kn::before{content:counter(k) " ";color:#9a4515;font-size:16px;vertical-align:4px;margin-right:4px}
+.k4 .ev .kn{font-style:italic;color:#6e300c}
+.k4 p{margin:0;color:#4f5869;font-size:15.5px}.k4 a{font-weight:700;font-size:15px;color:#6e300c;margin-top:auto}
+.dump{list-style:none;margin:0;padding:0;display:grid;gap:3px;font-size:13.5px;color:#1b2433;height:150px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 75%,transparent);mask-image:linear-gradient(#000 75%,transparent)}
+.dump li{padding-left:20px;position:relative}.dump li::before{content:"✓";position:absolute;left:0;color:#9a4515;font-weight:700}
+.k4 svg{width:100%;height:150px}
+.pmap rect{fill:#fbf9f5;stroke:#1b2433;stroke-width:2}.pmap rect.hl{fill:#e8a06a}.pmap rect.x{stroke-dasharray:4 3;opacity:.6}.pmap .ln{stroke:#1b2433;stroke-width:2;fill:none}.pmap .xx{stroke:#9a4515;stroke-width:3}
+.sopsvg .pg{fill:#fff;stroke:#1b2433;stroke-width:2.5}.sopsvg text{font:700 16px 'DM Sans',sans-serif;fill:#9a4515;letter-spacing:.1em}.sopsvg .ln{stroke:#c9bba8;stroke-width:5;stroke-linecap:round}.sopsvg .ok{fill:#1b2433}.sopsvg .tick{stroke:#fff;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.handsvg .me{fill:none;stroke:#9a4515;stroke-width:3;stroke-dasharray:5 4}.handsvg .arr{stroke:#1b2433;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}.handsvg .p{fill:none;stroke:#1b2433;stroke-width:3}.handsvg .bot{fill:none;stroke:#1b2433;stroke-width:3}.handsvg .eye{fill:#9a4515}
+.choose{font-size:clamp(24px,3vw,32px);margin:56px 0 18px;color:#f5f1ea}
+.dfy{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media (max-width:760px){.dfy{grid-template-columns:1fr}}
+.dfy > div{background:#fbf9f5;color:#1b2433;border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.dfy .k{font:700 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#9a4515}.dfy b{font:600 24px 'Fraunces',Georgia,serif}.dfy p{margin:0 0 8px;color:#4f5869}
+.amp{margin:40px 0 0;font:italic 400 clamp(22px,2.6vw,28px)/1.35 'Fraunces',Georgia,serif;color:#f3e0cf}
+
+.rust .skip > div{background:#fbf9f5}
+.rust .amp{margin:36px 0 0}
+</style>
 </head>
 <body>
 
@@ -486,38 +516,29 @@ footer{border-top:1px solid #2b3850;background:var(--ink);color:#d9dee8;font-siz
 </div></section>
 
 
-<section class="fw bg-paper" id="how" aria-labelledby="fw-h"><div class="wrap">
-  <div class="eyebrow">How we work</div>
-  <h2 id="fw-h">Dump. Evaluate. Document. Delegate.</h2>
-  <p class="lead">Most founders already dump, document and delegate, or try to. What's missing is the layer in between: someone who asks whether the work should exist before it gets written down and handed off.</p>
-
-  <div class="cake" role="list" aria-label="The F28 framework, in order">
-    <div class="layer" role="listitem">
-      <div><div class="n">Layer 1</div><h3>Dump</h3></div>
-      <p>Get the work out of your head. Every task, decision and handoff, exactly as it happens today, across the client journey and the employee journey.</p>
-      <div class="who">You and your team</div>
-    </div>
-    <div class="icing" role="listitem">
-      <div><div class="n">The layer most skip</div><h3>Evaluate</h3></div>
-      <div>
-        <p>An experienced operator reviews what came out before anything is written down. We look for what's missing, what's wasted, where revenue leaks and where the business leans too hard on one person.</p>
-        <div class="qs" aria-label="Questions we ask"><span>Should this step exist?</span><span>Is this the right way?</span><span>Who should own it?</span><span>What's missing?</span></div>
-      </div>
-      <div class="who"><span class="badge">This is where F28 comes in</span></div>
-    </div>
-    <div class="layer" role="listitem">
-      <div><div class="n">Layer 2</div><h3>Document</h3></div>
-      <p>Write down only what's worth keeping, in the form it needs: SOPs for people, decision guides for judgment calls, system notes for anything automated.</p>
-      <div class="who">Our team, with yours</div>
-    </div>
-    <div class="layer" role="listitem">
-      <div><div class="n">Layer 3</div><h3>Delegate</h3></div>
-      <p>Then decide who or what does each piece: a person, a system or AI. With clear ownership and decision rights, so nothing routes back to you.</p>
-      <div class="who">People, systems, AI</div>
-    </div>
-  </div>
-  <div class="legend"><span><i style="background:var(--ink)"></i>What every business has to do</span><span><i style="background:var(--icing);border:2px solid var(--amber)"></i>The professional layer in between</span></div>
-
+<section class="rust" id="how" aria-labelledby="fw-h"><div class="wrap">
+  <div class="eyebrow">How we turn knowledge into freedom</div>
+  <h2 id="fw-h" class="h2" style="font-size:clamp(32px,4.4vw,48px);margin:12px 0 16px">Dump. Evaluate. Document. Delegate.</h2>
+  <p class="lead">Freedom doesn't exist until the business knows what you know. Right now it runs on what's in your head and in the heads of a few key people. Our job is to turn that individual knowledge into institutional knowledge the business owns, so delegation sticks, growth repeats and a sale is realistic. This is how we do it.</p>
+  <ol class="k4">
+    <li><span class="kn">Dump</span><ul class="dump"><li>Send the proposal</li><li>Book the new client</li><li>Order supplies</li><li>Run payroll</li><li>Approve invoices</li><li>Onboard the new hire</li><li>Follow up on leads</li><li>Schedule the team</li><li>Answer vendor questions</li><li>Close out the month</li></ul><p>Get every task, decision and workaround out of your head and your team's heads, exactly as it happens today, across the client journey and the employee journey.</p></li>
+    <li class="ev"><span class="kn">Evaluate</span><svg viewBox="0 0 220 120" aria-hidden="true" class="pmap">
+<rect x="4" y="8" width="56" height="26" rx="6"/><rect x="82" y="8" width="56" height="26" rx="6"/><rect x="160" y="8" width="56" height="26" rx="6" class="x"/>
+<rect x="4" y="86" width="56" height="26" rx="6"/><rect x="82" y="86" width="56" height="26" rx="6" class="hl"/><rect x="160" y="86" width="56" height="26" rx="6"/>
+<path d="M60 21h22M138 21h22M110 34v52M60 99h22M138 99h22" class="ln"/>
+<path d="M176 15l24 12M200 15l-24 12" class="xx"/>
+</svg><p>We lay everything out as one process map and evaluate it end to end: what's missing, what's wasted, where revenue leaks and where the business leans too hard on one person. This is the Operational Assessment.</p><a href="#ways">What the Assessment covers →</a></li>
+    <li><span class="kn">Document</span><svg viewBox="0 0 120 120" aria-hidden="true" class="sopsvg">
+<rect x="22" y="8" width="76" height="104" rx="8" class="pg"/><text x="60" y="34" text-anchor="middle">SOP</text>
+<path d="M36 50h48M36 62h48M36 74h36M36 86h44" class="ln"/><circle cx="86" cy="96" r="12" class="ok"/><path d="M80 96l4 4 8-8" class="tick"/>
+</svg><p>Only what's worth keeping gets written down, in the form it needs: SOPs for people, decision guides for judgment calls, system notes for anything automated.</p></li>
+    <li><span class="kn">Delegate</span><svg viewBox="0 0 200 120" aria-hidden="true" class="handsvg">
+<circle cx="34" cy="38" r="14" class="me"/><path d="M12 92c0-16 10-28 22-28s22 12 22 28" class="me"/>
+<path d="M66 60h52" class="arr"/><path d="M110 52l10 8-10 8" class="arr"/>
+<circle cx="160" cy="30" r="10" class="p"/><path d="M144 62c0-10 7-18 16-18s16 8 16 18" class="p"/>
+<rect x="144" y="76" width="32" height="26" rx="6" class="bot"/><circle cx="154" cy="89" r="3" class="eye"/><circle cx="166" cy="89" r="3" class="eye"/><path d="M160 76v-6" class="bot"/>
+</svg><p>Each process goes to a person, a system or AI, with clear ownership and decision rights, so nothing routes back to you.</p></li>
+  </ol>
   <div class="skip">
     <div class="bad">
       <h4>Skip evaluation</h4>
@@ -530,8 +551,13 @@ footer{border-top:1px solid #2b3850;background:var(--ink);color:#d9dee8;font-siz
       <p>You document the business you should be running, not just the one you have. Fewer steps, clear owners, and work your team or AI can actually carry.</p>
     </div>
   </div>
-  <p class="guide">A polished SOP is not the same as an accurate one. <em>Documentation preserves the business you built. Evaluation helps you build a better one.</em></p>
-  <div class="ctas" style="margin-top:28px"><a href="https://calendly.com/28co/discovery" class="btn btn-amber" target="_blank" rel="noopener">Book a discovery call</a><a href="https://fallonscott.com/sop-suite.html" class="btn btn-ghost">Start with the SOP Suite</a></div>
+  
+  <p class="amp">A new hire won't fix a process nobody has documented and evaluated. Neither will AI. Both inherit the process, and both amplify it.</p>
+  <h3 class="choose">How do you want to get the knowledge out of your head?</h3>
+  <div class="dfy">
+    <div><span class="k">Done for you</span><b>Our team does it with you.</b><p>We run the dump, evaluate the full map, write the SOPs and hand each process to its owner, through an Operational Assessment and Transformation.</p><a href="https://calendly.com/28co/discovery" target="_blank" rel="noopener" class="btn btn-amber">Book a discovery call</a></div>
+    <div><span class="k">Do it yourself</span><b>The SOP Suite.</b><p>The do-it-yourself version of what we do in an engagement: the templates and the method to dump, document and delegate on your own.</p><a href="https://fallonscott.com/sop-suite.html" class="btn btn-ghost">Explore the SOP Suite</a></div>
+  </div>
 </div></section>
 
 
@@ -636,6 +662,15 @@ footer{border-top:1px solid #2b3850;background:var(--ink);color:#d9dee8;font-siz
 document.addEventListener('click',function(e){document.querySelectorAll('.mnav details[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});
 document.querySelectorAll('.mnav details').forEach(function(d){d.addEventListener('toggle',function(){if(d.open)document.querySelectorAll('.mnav details[open]').forEach(function(o){if(o!==d)o.removeAttribute('open')})})});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.mnav details[open]').forEach(function(d){d.removeAttribute('open');d.querySelector('summary').focus()})});
+</script>
+<script id="rv-js">
+(function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+document.documentElement.classList.add('js-rv');
+var els=[].slice.call(document.querySelectorAll('main section .wrap > *'));
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08,rootMargin:'0px 0px -6% 0px'});
+els.forEach(function(el){var sib=[].slice.call(el.parentNode.children).indexOf(el);el.style.transitionDelay=Math.min(sib,4)*90+'ms';el.classList.add('rv');io.observe(el)});
+setTimeout(function(){els.forEach(function(el){el.classList.add('in')})},4000);
+})();
 </script>
 </body>
 </html>

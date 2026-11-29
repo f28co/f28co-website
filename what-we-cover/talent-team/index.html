@@ -66,6 +66,12 @@ h1 em,h2 em{display:block}
 .mnav .menu a:hover,.mnav .menu a[aria-current]{background:#f3e0cf}
 @media (max-width:760px){.mnav{gap:14px 18px}.mnav .menu{position:static;margin-top:8px;box-shadow:none}}
 </style>
+<style id="rv-css">
+@media (prefers-reduced-motion:no-preference){
+.js-rv .rv{opacity:0;transform:translateY(28px);transition:opacity .75s cubic-bezier(.2,.7,.2,1),transform .75s cubic-bezier(.2,.7,.2,1)}
+.js-rv .rv.in{opacity:1;transform:none}
+}
+</style>
 </head>
 <body>
 <div style="font-family: 'DM Sans', system-ui, sans-serif; color: #1b2433; background: #f5f1ea; line-height: 1.6">
@@ -205,6 +211,15 @@ h1 em,h2 em{display:block}
 document.addEventListener('click',function(e){document.querySelectorAll('.mnav details[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});
 document.querySelectorAll('.mnav details').forEach(function(d){d.addEventListener('toggle',function(){if(d.open)document.querySelectorAll('.mnav details[open]').forEach(function(o){if(o!==d)o.removeAttribute('open')})})});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.mnav details[open]').forEach(function(d){d.removeAttribute('open');d.querySelector('summary').focus()})});
+</script>
+<script id="rv-js">
+(function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+document.documentElement.classList.add('js-rv');
+var els=[].slice.call(document.querySelectorAll('main section .wrap > *'));
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08,rootMargin:'0px 0px -6% 0px'});
+els.forEach(function(el){var sib=[].slice.call(el.parentNode.children).indexOf(el);el.style.transitionDelay=Math.min(sib,4)*90+'ms';el.classList.add('rv');io.observe(el)});
+setTimeout(function(){els.forEach(function(el){el.classList.add('in')})},4000);
+})();
 </script>
 </body>
 </html>
