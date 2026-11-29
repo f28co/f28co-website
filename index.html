@@ -526,34 +526,48 @@ h1,h2,h3{line-height:1.12}
 .tools .k{font:700 11.5px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--amber-dk)}
 .tools b{font:600 20px/1.2 var(--serif)}.tools span{color:#454d5d;font-size:15px}
 </style>
+<style id="mnav-css">
+.mnav{display:flex;flex-wrap:wrap;align-items:center;gap:22px;font-weight:500}
+.mnav details{position:relative;border:0!important;padding:0!important;margin:0}
+.mnav summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:6px;color:#1b2433;font:500 16px/1.4 'DM Sans',system-ui,sans-serif;justify-content:flex-start}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav summary::after{content:""!important;width:7px;height:7px;border-right:2px solid #9a4515;border-bottom:2px solid #9a4515;transform:rotate(45deg) translateY(-3px);font-size:0}
+.mnav details[open] summary::after{transform:rotate(-135deg) translateY(-1px)}
+.mnav summary.on{color:#9a4515}
+.mnav summary:focus-visible{outline:3px solid #e8a06a;outline-offset:3px}
+.mnav .menu{position:absolute;top:calc(100% + 12px);left:-14px;z-index:50;min-width:240px;background:#fbf9f5;border:2px solid #e2d9cb;border-radius:16px;padding:10px;box-shadow:0 18px 40px -24px rgba(27,36,51,.4);display:grid;gap:2px}
+.mnav .menu a{display:block;padding:9px 12px;border-radius:10px;color:#1b2433;text-decoration:none;font-weight:500}
+.mnav .menu a:hover,.mnav .menu a[aria-current]{background:#f3e0cf}
+@media (max-width:760px){.mnav{gap:14px 18px}.mnav .menu{position:static;margin-top:8px;box-shadow:none}}
+</style>
 </head>
 <body>
 <header><div class="wrap hd">
   <a href="/" class="logo">F28 <span>&amp;</span> Co.</a>
   <nav class="mnav" aria-label="Main">
-    <details><summary>Our expertise</summary><div class="menu">
-      <a href="/operations/">Operations</a>
-      <a href="/ai-readiness/">AI readiness</a>
-      <a href="/ai-visibility/">AI visibility</a>
-      <a href="/custom-platforms/">Custom platforms</a>
-      <a href="/what-we-cover/succession-exit/">Exit readiness</a>
-      <a href="/what-we-cover/">All eight areas</a>
-    </div></details>
-    <details><summary>Work with us</summary><div class="menu">
-      <a href="/operations/#ways">Operational Assessment</a>
-      <a href="/operations/#ways">Acceleration</a>
-      <a href="/operations/#ways">Transformation</a>
-      <a href="/operations/fractional-coo/">Fractional COO</a>
-      <a href="/what-we-cover/">Partner network</a>
-    </div></details>
-    <details><summary>About</summary><div class="menu">
-      <a href="/our-story/">Our story</a>
-      <a href="/team/">Our team</a>
-      <a href="https://fallonscott.com">Meet Fallon</a>
-      <a href="https://fallonscott.substack.com" target="_blank" rel="noopener">Insights</a>
-    </div></details>
-    <a href="https://calendly.com/28co/discovery" class="btn btn-amber" style="min-height:44px;padding:0 20px;font-size:15px" target="_blank" rel="noopener">Book a discovery call</a>
-  </nav>
+  <details><summary>Our expertise</summary><div class="menu">
+    <a href="/operations/">Operations</a>
+    <a href="/ai-readiness/">AI readiness</a>
+    <a href="/ai-visibility/">AI visibility</a>
+    <a href="/custom-platforms/">Custom platforms</a>
+    <a href="/what-we-cover/succession-exit/">Exit readiness</a>
+    <a href="/what-we-cover/">All eight areas</a>
+  </div></details>
+  <details><summary>Work with us</summary><div class="menu">
+    <a href="/operations/#ways">Operational Assessment</a>
+    <a href="/operations/#ways">Acceleration</a>
+    <a href="/operations/#ways">Transformation</a>
+    <a href="/operations/fractional-coo/">Fractional COO</a>
+    <a href="/what-we-cover/">Partner network</a>
+  </div></details>
+  <details><summary>About</summary><div class="menu">
+    <a href="/our-story/">Our story</a>
+    <a href="/team/">Our team</a>
+    <a href="https://fallonscott.com">Meet Fallon</a>
+    <a href="https://fallonscott.substack.com" target="_blank" rel="noopener">Insights</a>
+  </div></details>
+  <a href="https://calendly.com/28co/discovery" class="btn btn-amber" style="min-height:44px;padding:0 20px;font-size:15px" target="_blank" rel="noopener">Book a discovery call</a>
+</nav>
 </div></header>
 <main>
 

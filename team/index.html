@@ -48,6 +48,20 @@ h1 em,h2 em{display:block}
 .role ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;color:#3d4556}
 .f28faq details{border-top:1px solid #e2d9cb;padding:16px 0}.f28faq details:last-child{border-bottom:1px solid #e2d9cb}.f28faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:baseline}.f28faq summary::-webkit-details-marker{display:none}.f28faq summary::after{content:"+";color:#9a4515;font-size:22px;font-weight:700}.f28faq details[open] summary::after{content:"\2013"}.f28faq h3{font:600 20px/1.3 'Fraunces',Georgia,serif;color:#1b2433;margin:0}.f28faq p{margin:10px 0 0;color:#4a5262;max-width:68ch}.f28faq summary:focus-visible{outline:3px solid #e8a06a;outline-offset:3px}
 </style>
+<style id="mnav-css">
+.mnav{display:flex;flex-wrap:wrap;align-items:center;gap:22px;font-weight:500}
+.mnav details{position:relative;border:0!important;padding:0!important;margin:0}
+.mnav summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:6px;color:#1b2433;font:500 16px/1.4 'DM Sans',system-ui,sans-serif;justify-content:flex-start}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav summary::after{content:""!important;width:7px;height:7px;border-right:2px solid #9a4515;border-bottom:2px solid #9a4515;transform:rotate(45deg) translateY(-3px);font-size:0}
+.mnav details[open] summary::after{transform:rotate(-135deg) translateY(-1px)}
+.mnav summary.on{color:#9a4515}
+.mnav summary:focus-visible{outline:3px solid #e8a06a;outline-offset:3px}
+.mnav .menu{position:absolute;top:calc(100% + 12px);left:-14px;z-index:50;min-width:240px;background:#fbf9f5;border:2px solid #e2d9cb;border-radius:16px;padding:10px;box-shadow:0 18px 40px -24px rgba(27,36,51,.4);display:grid;gap:2px}
+.mnav .menu a{display:block;padding:9px 12px;border-radius:10px;color:#1b2433;text-decoration:none;font-weight:500}
+.mnav .menu a:hover,.mnav .menu a[aria-current]{background:#f3e0cf}
+@media (max-width:760px){.mnav{gap:14px 18px}.mnav .menu{position:static;margin-top:8px;box-shadow:none}}
+</style>
 </head>
 <body>
 <div style="font-family: 'DM Sans', system-ui, sans-serif; color: #1b2433; background: #f5f1ea; line-height: 1.6">
@@ -55,13 +69,29 @@ h1 em,h2 em{display:block}
 <header style="border-bottom: 1px solid #e2d9cb">
 <div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 20px; padding-bottom: 20px">
 <a href="/" class="serif" style="font-size: 28px; font-weight: 600; color: #1b2433; text-decoration: none">F28 <span style="color: #9a4515; font-style: italic">&amp;</span> Co.</a>
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-weight: 500">
-<a href="/operations/" style="color: #1b2433; text-decoration: none">Operations</a>
-<a href="/ai-visibility/" style="color: #1b2433; text-decoration: none">AI visibility</a>
-<a href="/ai-readiness/" style="color: #1b2433; text-decoration: none">AI readiness</a>
-<a href="/team/" aria-current="page" style="color: #9a4515; text-decoration: underline; text-underline-offset: 6px">Meet the team</a>
-<a href="https://fallonscott.com" style="color: #1b2433; text-decoration: none">Meet Fallon</a>
-<a href="https://calendly.com/28co/discovery" target="_blank" rel="noopener" class="btn btn-amber" style="min-height: 44px; padding: 0 20px; font-size: 15px">Book a discovery call</a>
+<nav class="mnav" aria-label="Main">
+  <details><summary>Our expertise</summary><div class="menu">
+    <a href="/operations/">Operations</a>
+    <a href="/ai-readiness/">AI readiness</a>
+    <a href="/ai-visibility/">AI visibility</a>
+    <a href="/custom-platforms/">Custom platforms</a>
+    <a href="/what-we-cover/succession-exit/">Exit readiness</a>
+    <a href="/what-we-cover/">All eight areas</a>
+  </div></details>
+  <details><summary>Work with us</summary><div class="menu">
+    <a href="/operations/#ways">Operational Assessment</a>
+    <a href="/operations/#ways">Acceleration</a>
+    <a href="/operations/#ways">Transformation</a>
+    <a href="/operations/fractional-coo/">Fractional COO</a>
+    <a href="/what-we-cover/">Partner network</a>
+  </div></details>
+  <details><summary class="on">About</summary><div class="menu">
+    <a href="/our-story/">Our story</a>
+    <a href="/team/" aria-current="page">Our team</a>
+    <a href="https://fallonscott.com">Meet Fallon</a>
+    <a href="https://fallonscott.substack.com" target="_blank" rel="noopener">Insights</a>
+  </div></details>
+  <a href="https://calendly.com/28co/discovery" class="btn btn-amber" style="min-height:44px;padding:0 20px;font-size:15px" target="_blank" rel="noopener">Book a discovery call</a>
 </nav>
 </div>
 </header>
@@ -177,5 +207,10 @@ h1 em,h2 em{display:block}
 </footer>
 
 </div>
+<script id="mnav-js">
+document.addEventListener('click',function(e){document.querySelectorAll('.mnav details[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});
+document.querySelectorAll('.mnav details').forEach(function(d){d.addEventListener('toggle',function(){if(d.open)document.querySelectorAll('.mnav details[open]').forEach(function(o){if(o!==d)o.removeAttribute('open')})})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.mnav details[open]').forEach(function(d){d.removeAttribute('open');d.querySelector('summary').focus()})});
+</script>
 </body>
 </html>
