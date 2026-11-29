@@ -415,6 +415,15 @@ h1,h2,h3{line-height:1.12}
 .js-rv .rv.in{opacity:1;transform:none}
 }
 </style>
+<style id="goals-css">
+.sform .goals-fs{border:0;margin:0;padding:0}
+.sform .goals-fs legend{font-weight:700;font-size:14.5px;padding:0;margin-bottom:8px}
+.sform .goals-fs legend span{font-weight:400;color:var(--muted)}
+.checks-g{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+@media (max-width:620px){.checks-g{grid-template-columns:1fr}}
+.checks-g label{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:15.5px;cursor:pointer}
+.sform .checks-g input{width:18px;height:18px;padding:0;accent-color:#9a4515}
+</style>
 </head>
 <body>
 <header><div class="wrap hd">
@@ -582,7 +591,6 @@ h1,h2,h3{line-height:1.12}
     <div class="eyebrow">No call needed to start</div>
     <h2 id="sc-h" class="h2">Request your Get Found plan.</h2>
     <p class="lead" style="font-size:18px">Tell us about your business and your site. We'll send back the starting point we recommend and what it includes. If you'd like to talk it through, we'll book a short call from there.</p>
-    <p class="note" style="margin-top:12px">Takes about two minutes.</p>
   </div>
   <form class="sform" name="get-found-plan" method="POST" action="/ai-visibility/thanks/" data-netlify="true" netlify-honeypot="company_url">
     <input type="hidden" name="form-name" value="get-found-plan">
@@ -596,7 +604,7 @@ h1,h2,h3{line-height:1.12}
     <div class="row"><label for="gf-lines">How many services or products do you offer?</label><select id="gf-lines" name="service_lines" required><option value="">Choose one</option><option>1 to 2</option><option>3 to 5</option><option>6 to 10</option><option>More than 10</option></select></div>
     <div class="row"><label for="gf-seo">When was your SEO last done?</label><select id="gf-seo" name="last_seo" required><option value="">Choose one</option><option>Never</option><option>In the last 12 months</option><option>1 to 3 years ago</option><option>More than 3 years ago</option><option>Not sure</option></select></div>
     <div class="row"><label for="gf-tier">Which starting point fits?</label><select id="gf-tier" name="starting_point"><option>Not sure yet</option><option>Tier 1: GEO Setup</option><option>Tier 2: SEO + GEO Setup</option><option>Tier 3: SEO + GEO + Content Setup</option></select></div>
-    <div class="row full"><label for="gf-goal">What's your number one goal?</label><select id="gf-goal" name="goal" required><option value="">Choose one</option><option>More calls and inquiries</option><option>Show up when people ask AI</option><option>Spend less on ads</option><option>Get ready to grow</option><option>Something else</option></select></div>
+    <fieldset class="row full goals-fs"><legend>What are your goals? <span>Pick all that apply.</span></legend><div class="checks-g"><label><input type="checkbox" name="goals" value="More calls and inquiries"> More calls and inquiries</label><label><input type="checkbox" name="goals" value="Show up when people ask AI"> Show up when people ask AI</label><label><input type="checkbox" name="goals" value="Spend less on ads"> Spend less on ads</label><label><input type="checkbox" name="goals" value="Get ready to grow"> Get ready to grow</label><label><input type="checkbox" name="goals" value="Something else"> Something else</label></div></fieldset>
     <div class="row full"><label for="gf-more">Anything else we should know? <span>(optional)</span></label><textarea id="gf-more" name="notes" rows="2"></textarea></div>
     <div class="row full"><button type="submit" class="btn btn-amber">Send my details</button></div>
   </form>
