@@ -590,13 +590,9 @@ h1,h2,h3{line-height:1.12}
 .uc-dots button[aria-current]{background:var(--amber);width:26px}
 </style>
 <style id="fc-center-css">
-.fc-center{text-align:center;display:flex;flex-direction:column;align-items:center}
-.fc-center .h2{max-width:24ch;margin-left:auto;margin-right:auto}
-.fc-center .portrait{max-width:320px;margin:12px auto 22px}
-.fc-center .lead{margin:0 auto;max-width:56ch}
-.rare{margin:34px auto 0;text-align:center;max-width:760px}
-.rare p{font:italic 400 clamp(19px,2.2vw,23px)/1.45 var(--serif);color:var(--ink);margin:0 0 22px}
-.rare .ctas{justify-content:center}
+.portrait{object-position:42% 50%}
+.fc-hero .ctas{gap:10px}.fc-hero .ctas .btn{padding:0 18px;font-size:15px}
+.rare-l{font:italic 400 clamp(18px,2vw,21px)/1.45 var(--serif);color:var(--ink);margin:26px 0 0;max-width:60ch}
 </style>
 </head>
 <body>
@@ -837,21 +833,20 @@ h1,h2,h3{line-height:1.12}
 </div></section>
 
 <section aria-labelledby="founder"><div class="wrap">
-  <div class="fc-center">
+  <div class="fc-hero">
+  <div>
     <div class="eyebrow">Founder-led. Team-delivered.</div>
     <h2 id="founder" class="h2">Led by someone who has found the gaps, closed them, and lived the result.</h2>
-    <img src="/images/fallon-scott.jpg" alt="Fallon Scott, CPA, founder of F28 &amp; Co." class="portrait" width="420" height="520">
     <p class="lead" style="font-size:18px">Fallon Scott, a CPA auditor and Lean Six Sigma certified operator, brings three perspectives most advisors only have one of.</p>
-  </div>
-  <div class="lenses">
+    <div class="lenses">
       <div><span class="k">Enterprise experience</span><b>Audit, risk, controls</b><p>Former KPMG auditor and founding member of Delta Air Lines' Internal Audit and Enterprise Risk Management practice.</p></div>
       <div><span class="k">Business ownership</span><b>Build, scale, delegate</b><p>Co-founder of an all-inclusive wedding and event venue that grew 11x in twelve months and now runs without her day to day.</p></div>
       <div><span class="k">Executive leadership</span><b>Strategy, execution</b><p>Leads F28 &amp; Co. and personally leads select engagements. Our team delivers the work.</p></div>
     </div>
-    
-  <div class="rare">
-    <p>Big Four auditor. Enterprise risk and compliance. CPA. And an owner who has sat in your seat. Few operators bring all of it to the table, and it shapes how every engagement runs.</p>
-    <div class="ctas"><a href="https://fallonscott.com/about" class="btn btn-amber">See why our founder's lens is rare</a><a href="/our-story/" class="btn btn-ghost">Our story</a><a href="/team/" class="btn btn-ghost">Meet the team</a></div>
+    <p class="rare-l">Big Four auditor. Enterprise risk and compliance. CPA. And an owner who has sat in your seat. Few operators bring all of it to the table, and it shapes how every engagement runs.</p>
+    <div class="ctas" style="margin-top:22px"><a href="https://fallonscott.com/about" class="btn btn-amber">See why our founder's lens is rare</a><a href="/our-story/" class="btn btn-ghost">Our story</a><a href="/team/" class="btn btn-ghost">Meet the team</a></div>
+  </div>
+  <img src="/images/fallon-scott.jpg" alt="Fallon Scott, CPA, founder of F28 &amp; Co." class="portrait" width="420" height="520">
   </div>
   <div class="origin">
     <div><span class="k">How the firm began</span><h3>From an agency clients wouldn't leave to a firm that looks at the whole business.</h3><p>F28 Agency started in 2019 building workflows and systems for founders. Clients kept bringing us the next problem, and we kept finding the same thing: a marketing problem was really a sales process problem, and a hiring problem was really a training problem. So we became a firm that diagnoses the whole business first.</p></div>
