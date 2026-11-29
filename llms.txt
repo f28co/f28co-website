@@ -44,3 +44,4 @@ F28 began in 2019 as F28 Agency, an operations and systems agency. Clients staye
 ## Contact
 - Business Gap Assessment: https://tally.so/r/3l4WDB
 - Email: info@f28co.com
+- [Custom platforms](https://f28co.com/custom-platforms/): When off-the-shelf software stops fitting, F28 maps the operation, defines requirements and manages a custom platform build with trusted development partners.
