@@ -316,6 +316,112 @@ footer{border-top:1px solid #2b3850;background:var(--ink);color:#d9dee8;font-siz
 .rust .skip > div{background:#fbf9f5}
 .rust .amp{margin:36px 0 0}
 </style>
+<style id="ops3-css">
+.ctr{text-align:center;margin-left:auto;margin-right:auto}
+main .h2{font-size:clamp(30px,4vw,44px);line-height:1.1;margin:12px 0 16px;max-width:24ch}
+main .h2.ctr{max-width:28ch;margin-left:auto;margin-right:auto}
+.gd2 .lead{font-family:var(--sans)}
+.sub2{font:600 clamp(20px,2.4vw,26px)/1.35 var(--serif);color:var(--amber-dk);margin:4px 0 14px;max-width:44ch}
+.b3{margin-top:36px;padding-top:22px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media (max-width:760px){.b3{grid-template-columns:1fr}}
+.b3 b{display:block;font:600 21px var(--serif)}.b3 span{color:var(--muted)}
+.havewant{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+@media (max-width:760px){.havewant{grid-template-columns:1fr}}
+.havewant > div{border-radius:18px;padding:24px 26px}
+.have{background:#222d42;border:1px solid #2f3d58}.want{background:#2b2418;border:1px solid #6b4a2a}
+.havewant .k{display:block;font:700 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--amber-lt);margin-bottom:12px}
+.havewant ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.havewant li{color:#e7e9ee;font-size:18px;padding-left:28px;position:relative}
+.have li::before{content:"–";position:absolute;left:4px;color:#aab4c6}
+.want li::before{content:"✓";position:absolute;left:2px;color:var(--amber-lt);font-weight:700}
+.knowwhere{margin:30px auto 0;max-width:62ch;text-align:center;color:#d9dee8;font-size:18px}
+.alone{margin:22px auto 0;padding-top:22px;border-top:1px solid #2f3d58;text-align:center;font:600 clamp(22px,2.6vw,28px) var(--serif);color:var(--cream);max-width:none}
+.gd2{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+@media (max-width:860px){.gd2{grid-template-columns:1fr}}
+.gstats{display:grid;gap:12px}
+.gstats div{background:var(--paper);border:2px solid var(--line);border-radius:16px;padding:16px 20px}
+.gstats b{display:block;font:600 30px var(--serif);color:var(--amber-dk)}.gstats span{color:var(--muted)}
+.plan{max-width:920px;margin:34px auto 0;display:grid;gap:10px}
+.arr{text-align:center;color:var(--amber);font-size:22px}
+.stage{display:block;font:700 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--amber-dk);margin-bottom:12px}
+.cap,.dlg{background:var(--cream);border:2px solid var(--line);border-radius:20px;padding:22px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media (max-width:620px){.two{grid-template-columns:1fr}}
+.two > div{background:var(--paper);border-radius:14px;padding:16px 18px}
+.two b,.dlg .t{display:block;font:600 21px var(--serif);margin:6px 0 4px}.two p,.dlg p{margin:0;color:var(--muted)}
+.ico{width:26px;height:26px;fill:none;stroke:var(--amber);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ev{background:var(--ink);color:var(--cream);border-radius:22px;padding:30px 30px 26px;box-shadow:0 24px 50px -30px rgba(27,36,51,.6)}
+.ev .stage{color:var(--amber-lt)}
+.ev h3{font:600 clamp(34px,4.4vw,48px)/1 var(--serif);color:var(--cream);margin:0 0 12px}
+.ev > p{color:#d9dee8;font-size:17.5px;max-width:70ch}
+.lenses4{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}
+@media (max-width:620px){.lenses4{grid-template-columns:1fr}}
+.lenses4 div{background:#2a3650;border-radius:14px;padding:16px 18px}
+.lenses4 .ico{stroke:var(--amber-lt)}
+.lenses4 b{display:block;font:600 19px var(--sans);color:var(--cream);margin:6px 0 2px}.lenses4 span{color:#c4cad6;font-size:15px}
+.ev .res{margin:0;padding-top:16px;border-top:1px solid #3a4862;color:var(--amber-lt);font-weight:700;font-size:17px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.three div{background:var(--paper);border-radius:12px;padding:14px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px;font-weight:600}
+.pov{max-width:920px;margin:28px auto 0;background:var(--ink);border-radius:20px;padding:26px 30px}
+.pov .q{font:600 clamp(22px,2.6vw,28px)/1.3 var(--serif);color:var(--cream);margin:0 0 10px}
+.pov p{color:#d9dee8;margin:0}
+.diy2{max-width:920px;margin:18px auto 0;color:var(--muted);font-size:16px}
+.asmt{display:grid;grid-template-columns:300px 1fr;gap:44px;align-items:start}
+@media (max-width:860px){.asmt{grid-template-columns:1fr}.report{max-width:260px}}
+.report{background:var(--paper);border-radius:14px;padding:18px;box-shadow:0 26px 50px -30px rgba(27,36,51,.55);border:1px solid var(--line);display:grid;gap:10px;transform:rotate(-2deg)}
+.rc{background:var(--ink);border-radius:8px;padding:16px;color:var(--cream)}.rc span{display:block;font-size:12px;color:#c4cad6}.rc b{font:600 20px var(--serif);color:var(--amber-lt)}
+.report i{display:block;height:8px;border-radius:4px;background:#e2d9cb}.report i.s{width:60%}
+.sw{display:flex;gap:8px}.sw em{flex:1;height:34px;border-radius:6px;background:#b5654a}.sw em:nth-child(2){background:#d6b56a}.sw em:nth-child(3){background:#8aa58b}
+.inside{margin-top:18px;background:var(--paper);border:2px solid #d7c6b1;border-radius:14px;padding:0}
+.inside summary{padding:16px 20px;font-weight:700;color:var(--amber-dk);cursor:pointer}
+.inside .r4{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 20px 20px}
+@media (max-width:620px){.inside .r4{grid-template-columns:1fr}}
+.inside .r4 div{background:var(--cream);border-radius:12px;padding:14px 16px}
+.inside .n{font:600 19px var(--serif)}.inside .r4 p{margin:4px 0 0;color:var(--muted);font-size:15.5px}
+.need4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+@media (max-width:1000px){.need4{grid-template-columns:1fr 1fr}}@media (max-width:560px){.need4{grid-template-columns:1fr}}
+.need4 article{background:var(--paper);border:2px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.need4 .need{font:600 22px/1.2 var(--serif);color:var(--amber-dk)}
+.need4 b{font:700 15px var(--sans);letter-spacing:.02em}
+.need4 p{margin:0;color:var(--muted);font-size:15.5px}
+.need4 details{border:0;padding:0}.need4 summary{font-size:15px;font-weight:700;cursor:pointer}
+.need4 .proj{padding-left:18px;margin:8px 0 0;font-size:14.5px;color:var(--muted)}
+.need4 .go{margin-top:auto;padding-top:8px;font-weight:700;color:var(--amber-dk)}
+</style>
+<style id="ops3b-css">
+.pmico{width:130px;height:34px;fill:none;stroke:var(--amber);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.pmico .f{fill:var(--amber)}
+.rustbox{background:#6e300c!important}.rustbox p{color:#f3e0cf!important}.rustbox .q{color:#fff8f0!important}
+.know{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}
+.know li{padding-left:28px;position:relative;font-size:17px}.know li::before{content:"✓";position:absolute;left:4px;color:var(--amber);font-weight:700}
+.aiwarn{border-left:3px solid var(--amber);padding:4px 0 4px 14px;color:var(--ink);font-weight:500;margin:0}
+.hasbp{position:relative;overflow:hidden}
+.bpbg{position:absolute;top:24px;right:-40px;width:520px;opacity:.16;pointer-events:none}
+@media (max-width:900px){.bpbg{display:none}}
+.hasbp .wrap{position:relative}
+.bpsvg{width:100%;height:auto;display:block}
+.bpsvg .grid path{stroke:#1b2433;stroke-width:.5;fill:none;opacity:.5}
+.bpsvg .wall path{stroke:#1b2433;stroke-width:4;fill:none}
+.bpsvg .thin path{stroke:#1b2433;stroke-width:1.4;fill:none}
+.bpsvg .dim path{stroke:#9a4515;stroke-width:1.2;fill:none}
+.bpsvg .lbl text{font:700 9px var(--sans);letter-spacing:.14em;fill:#9a4515}
+.bprow{display:grid;grid-template-columns:1.5fr 1fr;gap:34px;align-items:center}
+@media (max-width:860px){.bprow{grid-template-columns:1fr}.bpmini{max-width:340px}}
+.asmt .h2{max-width:none}
+.need4 .go{text-wrap:balance}
+.bpline{margin:14px 0 0;max-width:62ch;color:var(--muted)}.bpline b{color:var(--ink)}
+.bpmini{background:#1b2433;border-radius:16px;padding:14px}
+.bpmini .grid path{stroke:#4a5a7a;opacity:.6}.bpmini .wall path,.bpmini .thin path{stroke:#e8eef8}.bpmini .dim path{stroke:#e8a06a}.bpmini .lbl text{fill:#e8a06a}
+</style>
+<style id="ops3c-css">
+.herogrid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+@media (max-width:980px){.herogrid{grid-template-columns:1fr}.bpcard{max-width:520px}}
+.bpcard{margin:0;background:#1b2433;border-radius:18px;padding:10px;box-shadow:0 30px 60px -36px rgba(27,36,51,.7)}
+.bpcard svg{display:block;width:100%;height:auto;border-radius:12px}
+.bpcard figcaption{color:#e8a06a;font:italic 400 16px var(--serif);text-align:center;padding:8px 0 4px}
+.bpmini{background:#1b2433;border-radius:16px;padding:8px}.bpmini svg{display:block;width:100%;height:auto;border-radius:10px}
+.btn-ink{background:var(--ink);color:var(--cream)}.btn-ink:hover{background:#2a3650;color:var(--cream)}
+.ctr2{justify-content:center;margin-top:28px}
+.diy2.ctr{text-align:center}
+</style>
 </head>
 <body>
 
@@ -332,9 +438,9 @@ footer{border-top:1px solid #2b3850;background:var(--ink);color:#d9dee8;font-siz
     <a href="/what-we-cover/">All eight areas</a>
   </div></details>
   <details><summary>Work with us</summary><div class="menu">
-    <a href="/operations/#ways">Operational Assessment</a>
-    <a href="/operations/#ways">Acceleration</a>
-    <a href="/operations/#ways">Transformation</a>
+    <a href="/operations/#assessment">Operational Assessment</a>
+    <a href="/operations/#ways-accelerate">Acceleration</a>
+    <a href="/operations/#ways-transform">Transformation</a>
     <a href="/operations/fractional-coo/">Fractional COO</a>
     <a href="https://fallonscott.com/sop-suite.html">SOP Suite</a>
     <a href="/what-we-cover/">Partner network</a>
@@ -350,113 +456,191 @@ footer{border-top:1px solid #2b3850;background:var(--ink);color:#d9dee8;font-siz
 </div></header>
 
 <main>
-<section class="hero"><div class="wrap">
+<section class="hero"><div class="wrap herogrid"><div>
   <div class="eyebrow">Operations consulting &amp; fractional COO</div>
-  <h1>Operations that run <em>without you.</em></h1>
-  <p data-speakable class="lead">Your business shouldn't need you in every room. F28 stands for freedom: we build the operating system your business runs on, so it can grow, step out from under you, or sell, on your terms.</p>
-  <div class="paths">
-    <a href="#signs" class="path">
-      <span class="pk">Path 1 · Right now</span>
-      <b>I'm buried in the day to day.</b>
-      <span>Scaling or selling isn't even on the radar yet. You need the business to stop running through you.</span>
-      <span class="go">Start here ↓</span>
-    </a>
-    <a href="#end" class="path">
-      <span class="pk">Path 2 · The end in mind</span>
-      <b>I'm thinking about stepping back, succession or selling.</b>
-      <span>78% of business owners have no exit or succession plan. Every one of those plans runs on strong operations.</span>
-      <span class="go">Plan your way out ↓</span>
-    </a>
+  <h1 style="max-width:19ch">Get your operations in order so you can fund, scale, or <em>sell what you built.</em></h1>
+  <p class="sub2">You can't scale chaos. You can't sell a company that only runs when you're in the room.</p>
+  <p data-speakable class="lead">Whether you're preparing for growth, seeking capital, building a succession plan or simply ready to reclaim your time, we help you build the operational infrastructure to make it possible.</p>
+  <div class="ctas" style="margin-top:28px"><a href="https://calendly.com/28co/discovery" class="btn btn-amber" target="_blank" rel="noopener">Book a discovery call</a><a href="#approach" class="btn btn-ghost">Explore our approach</a></div>
+  <div class="b3">
+    <div><b>Built to scale</b><span>Grow without creating more chaos.</span></div>
+    <div><b>Built to fund</b><span>Strengthen your position for capital.</span></div>
+    <div><b>Built to transfer</b><span>Create options beyond your involvement.</span></div>
   </div>
-  <div class="ctas" style="margin-top:28px"><a href="https://calendly.com/28co/discovery" class="btn btn-amber" target="_blank" rel="noopener">Book a discovery call</a><a href="https://tally.so/r/3l4WDB" class="btn btn-ghost" target="_blank" rel="noopener">Take the 2-minute Gap Assessment</a></div>
-  <p class="kw">Operations consulting · Fractional COO · Operational assessment · Succession readiness</p>
+</div><figure class="bpcard"><svg viewBox="0 0 560 420" class="bpsvg" role="img" aria-label="Architectural floor plan in the style of a blueprint">
+<defs>
+<pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" stroke="#e9dcc0" stroke-width="1.2"/></pattern>
+<pattern id="tile" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0V14" fill="none" stroke="#e9dcc0" stroke-width=".4" opacity=".55"/></pattern>
+</defs>
+<rect width="560" height="420" fill="#1b2433"/>
+<g fill="none" stroke="#e9dcc0" stroke-linecap="square">
+<!-- dimension lines -->
+<g stroke-width=".8" opacity=".85"><path d="M90 26H500M90 20v12M500 20v12M60 70V330M54 70h12M54 330h12M530 120V330M524 120h12M524 330h12M110 362H300M110 356v12M300 356v12M330 362H500M330 356v12M500 356v12"/><path d="M94 26l8-3v6zM496 26l-8-3v6z" fill="#e9dcc0"/></g>
+<!-- outer walls with hatch -->
+<path d="M90 50H500V120H520V340H90Z" stroke-width="3"/>
+<path d="M90 50H500V56H96V334H514V126H500V120H520V340H90Z" fill="url(#hatch)" stroke="none" opacity=".7"/>
+<!-- interior walls -->
+<g stroke-width="3"><path d="M210 50V150M210 180V250M90 150H170M240 150H330M330 50V110M330 140V250M90 250H190M230 250H330M420 120V340M330 200H420"/></g>
+<!-- tiled bath -->
+<rect x="96" y="156" width="110" height="90" fill="url(#tile)" stroke="none"/>
+<!-- door swings -->
+<g stroke-width="1.2"><path d="M170 150a30 30 0 0 1 30 30M190 250a30 30 0 0 0 30 -30M330 110a30 30 0 0 1 30 30M420 280a26 26 0 0 0 -26 26"/><path d="M200 150v30M220 250v-30M360 110h-30M394 306h26" opacity=".6"/></g>
+<!-- stairs -->
+<g stroke-width="1"><path d="M240 180l60 40M232 192l60 40M246 172l60 40"/><path d="M244 184l-6 10M256 192l-6 10M268 200l-6 10M280 208l-6 10M292 216l-6 10"/></g>
+<!-- dashed room outlines -->
+<g stroke-width=".9" stroke-dasharray="5 4" opacity=".8"><rect x="226" y="66" width="90" height="70"/><rect x="346" y="66" width="140" height="44"/><rect x="346" y="214" width="62" height="110"/><rect x="434" y="140" width="72" height="190"/><rect x="104" y="264" width="216" height="62"/></g>
+<!-- windows -->
+<g stroke-width="2"><path d="M130 50h40M380 50h50M90 90v30M520 200v40M200 340h50"/></g>
+</g>
+<!-- numbered rooms -->
+<g font-family="DM Sans, system-ui, sans-serif" font-size="13" font-weight="600" fill="#e9dcc0" text-anchor="middle">
+<g fill="none" stroke="#e9dcc0" stroke-width="1.3"><circle cx="140" cy="100" r="13"/><circle cx="270" cy="100" r="13"/><circle cx="470" cy="240" r="13"/><circle cx="210" cy="296" r="13"/></g>
+<text x="140" y="105">1</text><text x="270" y="105">2</text><text x="470" y="245">4</text><text x="210" y="301">3</text>
+</g>
+<!-- dimension numbers -->
+<g font-family="DM Sans, system-ui, sans-serif" font-size="10" fill="#e9dcc0" opacity=".9" text-anchor="middle">
+<text x="295" y="18">15700</text><text x="205" y="378">6280</text><text x="415" y="378">8800</text>
+<text x="48" y="200" transform="rotate(-90 48 200)">10800</text><text x="546" y="225" transform="rotate(-90 546 225)">8800</text>
+</g>
+<!-- legend -->
+<g font-family="DM Sans, system-ui, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#e8a06a">
+<text x="90" y="404">1 ASSESS</text><text x="200" y="404">2 ACCELERATE</text><text x="318" y="404">3 TRANSFORM</text><text x="414" y="404">4 LEAD</text>
+</g>
+</svg>
+<figcaption>Every way to work with us starts with the blueprint.</figcaption></figure></div></section>
+
+<section class="navy" id="signs" aria-labelledby="pb-h"><div class="wrap">
+  <h2 id="pb-h" class="h2 ctr" style="color:var(--cream)">You've built something valuable. But what's it costing you?</h2>
+  <div class="havewant">
+    <div class="have"><span class="k">The business you have</span><ul><li>Your team waits on you.</li><li>Your calendar isn't your own.</li><li>Growth exposes more problems.</li><li>You don't know what to fix first.</li><li>You can't confidently step away.</li></ul></div>
+    <div class="want"><span class="k">The business you want</span><ul><li>Your team knows what to do.</li><li>You decide how to spend your time.</li><li>Your infrastructure supports growth.</li><li>You have a clear operational roadmap.</li><li>You have options for your future.</li></ul></div>
+  </div>
+  <p class="knowwhere">What looks like a people, money or technology problem often starts somewhere else in your operations. The challenge is knowing where.</p>
+  <p class="alone">You don't have to figure out how to get there alone.</p>
 </div></section>
 
-<section class="navy" id="signs" aria-labelledby="signs-h"><div class="wrap">
-  <div class="eyebrow">Sound familiar?</div>
-  <h2 id="signs-h">You grew. Your operations didn't.</h2>
-  <div class="signs">
-    <div>Every answer, approval and fix still routes through you.</div>
-    <div>You can't take a week off without something breaking.</div>
-    <div>You keep hiring, and people keep leaving or underperforming.</div>
-    <div>Sales are good, and cash is still tight.</div>
-    <div>New hires shadow you for weeks because nothing is written down.</div>
-    <div>You're building AI on top of processes nobody has mapped.</div>
+<section aria-labelledby="gd-h"><div class="wrap gd2">
+  <div>
+    <div class="eyebrow">Your guide</div>
+    <h2 id="gd-h" class="h2">Auditors, operators and business owners who have sat in your seat.</h2>
+    <p class="lead">F28 &amp; Co. is led by Fallon Scott, a CPA auditor and founding member of Delta Air Lines' Internal Audit and Enterprise Risk Management practice, who co-founded and scaled her own business before stepping out of the day to day. Our in-house team delivers the work, with vetted specialists for everything outside operations.</p>
+    <div class="ctas" style="margin-top:22px"><a href="/our-story/" class="btn btn-ghost">Our story</a><a href="/team/" class="btn btn-ghost">Meet the team</a></div>
   </div>
-  <p class="after">These look like people problems, money problems and tech problems. Almost every time, <em>they're operations problems.</em></p>
-  <div class="pp dark">
-    <div class="card"><p class="q">"I keep hiring the wrong people."</p><p class="a"><b>Underneath:</b> no real process for attracting, interviewing, onboarding, training or reviewing them. Your talent gap is probably a process gap.</p></div>
-    <div class="card"><p class="q">"Cash is always tight, even though sales are good."</p><p class="a"><b>Underneath:</b> the invoice waits on someone, there's no deposit at signing, and scope creep never gets billed.</p></div>
+  <div class="gstats">
+    <div><b>60+</b><span>Operations engagements since 2019</span></div>
+    <div><b>Big Four</b><span>Audit and enterprise risk background</span></div>
+    <div><b>11×</b><span>Growth in our founder's own business</span></div>
   </div>
-  <div class="ctas" style="margin-top:32px"><a href="#ways" class="btn btn-amber">See how we fix it</a><a href="https://calendly.com/28co/discovery" class="btn btn-line" target="_blank" rel="noopener">Book a discovery call</a></div>
 </div></section>
-<section class="bg-sand" id="ways" aria-labelledby="dr-h"><div class="wrap">
-  <div class="eyebrow">Four ways to work with us</div>
-  <h2 id="dr-h" style="font-size:clamp(30px,4vw,44px);margin:12px 0 14px;max-width:22ch">Blueprint first. Then we build.</h2>
-  <p class="lead">Think of your business as a house. Architects don't start with the countertops, and a good contractor doesn't knock down walls before inspecting the foundation. Before we implement AI, fix what's broken or build anything new, we look under the hood, learn your vision for the house, and draw the blueprint. Then you choose how much building you need.</p>
-  <figure class="bp" aria-label="Illustration: a house drawn as a blueprint, with the four ways to work with us marked on it">
-    <svg viewBox="0 0 900 400" role="img" aria-labelledby="bp-t">
-      <title id="bp-t">A blueprint of a house: the inspection starts at the foundation, a renovation fixes one room, a full rebuild covers the whole structure, and an estate manager runs the finished house.</title>
-      <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#2f3d58" stroke-width="1"/></pattern></defs>
-      <rect width="900" height="400" fill="#1b2433"/><rect width="900" height="400" fill="url(#grid)"/>
-      <g fill="none" stroke="#c9d2e3" stroke-width="2.5" stroke-linejoin="round">
-        <path d="M300 170 L450 70 L600 170"/>
-        <rect x="320" y="170" width="260" height="150"/>
-        <line x1="450" y1="170" x2="450" y2="320"/>
-        <line x1="320" y1="245" x2="450" y2="245"/>
-        <rect x="490" y="250" width="44" height="70"/>
-        <rect x="350" y="190" width="60" height="40"/><rect x="480" y="190" width="70" height="40"/>
-      </g>
-      <rect x="320" y="245" width="130" height="75" fill="#e8a06a" fill-opacity=".22" stroke="#e8a06a" stroke-width="2.5"/>
-      <rect x="290" y="320" width="320" height="18" fill="#e8a06a" fill-opacity=".35" stroke="#e8a06a" stroke-width="2.5"/>
-      <rect x="300" y="60" width="300" height="290" fill="none" stroke="#e8a06a" stroke-width="1.5" stroke-dasharray="7 6"/>
-      <g font-family="DM Sans, system-ui, sans-serif" fill="#f5f1ea">
-        <g><circle cx="150" cy="330" r="15" fill="#9a4515"/><text x="150" y="335" text-anchor="middle" font-size="15" font-weight="700">1</text>
-          <text x="40" y="300" font-size="17" font-weight="700">Inspection</text><text x="40" y="322" font-size="14" fill="#c9d2e3">Assessment</text>
-          <path d="M168 330 H285" stroke="#e8a06a" stroke-width="1.5"/></g>
-        <g><circle cx="150" cy="200" r="15" fill="#9a4515"/><text x="150" y="205" text-anchor="middle" font-size="15" font-weight="700">2</text>
-          <text x="40" y="160" font-size="17" font-weight="700">Renovation</text><text x="40" y="182" font-size="14" fill="#c9d2e3">Acceleration</text>
-          <path d="M168 200 H250 L330 270" stroke="#e8a06a" stroke-width="1.5" fill="none"/></g>
-        <g><circle cx="740" cy="110" r="15" fill="#9a4515"/><text x="740" y="115" text-anchor="middle" font-size="15" font-weight="700">3</text>
-          <text x="765" y="105" font-size="17" font-weight="700">Full rebuild</text><text x="765" y="127" font-size="14" fill="#c9d2e3">Transformation</text>
-          <path d="M722 110 H605" stroke="#e8a06a" stroke-width="1.5"/></g>
-        <g><circle cx="740" cy="270" r="15" fill="#9a4515"/><text x="740" y="275" text-anchor="middle" font-size="15" font-weight="700">4</text>
-          <text x="765" y="265" font-size="17" font-weight="700">Estate manager</text><text x="765" y="287" font-size="14" fill="#c9d2e3">Leadership</text>
-          <path d="M722 270 H540" stroke="#e8a06a" stroke-width="1.5"/></g>
-      </g>
-    </svg>
-  </figure>
 
-<article class="door start">
-    <div class="dh"><span class="tag">1 · Assess · Start here</span><h3>Operational Assessment</h3><p class="like">The inspection.</p></div>
-    <dl class="dd">
-      <div><dt>For when</dt><dd>Something feels off, or you're about to invest in a rebuild, a hire or AI and want to know where to start.</dd></div>
-      <div><dt>What happens</dt><dd>This is the foundation. We document how your business runs today across the client and employee journeys, capture the SOPs, and look under the hood: where time and cash leak, what's missing, and where everything still depends on one person.</dd></div>
-      <div><dt>You walk away with the four R's</dt><dd>
-        <ul class="rs">
-          <li><b>Remediation.</b> Every gap that needs fixing, and how.</li>
-          <li><b>Risks.</b> What could hurt the business, and what to mitigate first.</li>
-          <li><b>Roadmap.</b> The prioritized timeline for fixing it all.</li>
-          <li><b>Readiness.</b> Where AI fits, and whether your business is ready for it yet.</li>
-        </ul>
-        <p class="then">Then you choose: a targeted Acceleration, a full Transformation, fractional leadership, or take the plan and run it yourself.</p>
-      </dd></div>
-    </dl>
-    <div class="out">Outcome · Clarity</div>
-    <a href="https://calendly.com/28co/discovery" class="btn btn-amber start-btn" target="_blank" rel="noopener">Start with an Assessment</a>
-  </article>
+<section class="bg-paper" id="approach" aria-labelledby="ap-h"><div class="wrap">
+  <div class="eyebrow ctr">How we help you get there</div>
+  <h2 id="ap-h" class="h2 ctr" style="max-width:none">We don't just document your operations. We improve them.</h2>
+  <p class="lead ctr" style="margin-left:auto;margin-right:auto">Documentation tells you how your business runs.<br>An assessment tells you how it should run.</p>
+  <div class="plan">
+    <div class="cap"><span class="stage">01 · Capture the current state</span>
+      <div class="two">
+        <div><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M4 6l1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17"/><path d="M11 6h9M11 12h9M11 18h6"/></svg><b>Dump</b><p>Get the knowledge, tasks and decisions out of your head and your team's heads.</p></div>
+        <div><svg viewBox="0 0 160 40" aria-hidden="true" class="pmico"><rect x="2" y="12" width="28" height="16" rx="3"/><rect x="46" y="2" width="28" height="16" rx="3"/><rect x="46" y="22" width="28" height="16" rx="3"/><rect x="90" y="12" width="28" height="16" rx="3"/><rect x="130" y="12" width="28" height="16" rx="3" class="f"/><path d="M30 20h8l8-10M38 20l8 10M74 10l8 10h8M74 30l8-10M118 20h12"/></svg><b>Document</b><p>Capture how the work happens today, in process maps and SOPs.</p></div>
+      </div>
+    </div>
+    <div class="arr" aria-hidden="true">↓</div>
+    <div class="ev"><span class="stage">02 · Where our expertise comes in</span>
+      <h3>Evaluate.</h3>
+      <p>Getting the work out of your head is only the beginning. An experienced operations professional examines your business through four lenses to find inefficiencies, risks, dependencies, unnecessary work, automation opportunities and ways to raise the value of the business.</p>
+      <div class="lenses4">
+        <div><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4V3h6v1M9 12l2 2 4-4"/></svg><b>Auditor</b><span>Where are the risks and gaps?</span></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg><b>Operator</b><span>How could this run better?</span></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 12h18"/></svg><b>Business owner</b><span>What makes commercial sense?</span></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg><b>Prospective buyer</b><span>Would this business run without you?</span></div>
+      </div>
+      <p class="res">The result: your Operational Assessment and a prioritized roadmap.</p>
+    </div>
+    <div class="arr" aria-hidden="true">↓</div>
+    <div class="dlg"><span class="stage">03 · Build the future state</span>
+      <b class="t">Improve and delegate.</b>
+      <p>We implement the recommended improvements, document the new way of working, and hand each piece to its right owner.</p>
+      <div class="three">
+        <div><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.2c3 .3 5.5 2.7 5.5 5.8"/></svg><span>People</span></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><rect x="3" y="4" width="8" height="7" rx="1.5"/><rect x="13" y="13" width="8" height="7" rx="1.5"/><path d="M7 11v5h6"/></svg><span>Systems</span></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg><span>AI</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="pov rustbox"><p class="q">Just because you've documented a process doesn't mean it's a process worth keeping, or worth handing to another person or to AI.</p><p>When you keep a process and delegate it, you pass the way things are done today to whoever, or whatever, takes it over. Before you delegate it, automate it, hire someone to do it or build technology around it, have someone evaluate whether it should exist in the first place.</p></div>
+  <div class="ctas ctr2"><a href="https://calendly.com/28co/discovery" target="_blank" rel="noopener" class="btn btn-ink">I want this done for me</a><a href="https://fallonscott.com/sop-suite.html" class="btn btn-ghost">I'd rather do it myself</a></div>
+  <p class="diy2 ctr">Doing it yourself? The SOP Suite walks you through capturing the current state on video, with the templates, at your own pace.</p>
+</div></section>
 
-  <div class="doors">
-    <article class="door">
-      <span class="tag">2 · Accelerate</span><h3>Operational Acceleration</h3><p class="like">The renovation.</p>
-      <dl class="dd">
-        <div><dt>For when</dt><dd>You already know the bottleneck.</dd></div>
-        <div><dt>What happens</dt><dd>One targeted project, scoped start to finish, without redesigning everything else.</dd></div>
-        <div><dt>You walk away with</dt><dd>That problem solved, documented and handed to your team.</dd></div>
-      </dl>
-      <details>
-        <summary><h3>See targeted projects</h3></summary>
-        <ul class="proj">
+<section class="bg-sand" id="assessment" aria-labelledby="as-h"><div class="wrap asmt">
+  <div class="report" aria-hidden="true"><div class="rc"><span>F28 &amp; Co.</span><b>Operational Assessment</b></div><i></i><i></i><i class="s"></i><div class="sw"><em></em><em></em><em></em></div><i></i><i class="s"></i></div>
+  <div>
+    <div class="eyebrow">The Operational Assessment</div>
+    <h2 id="as-h" class="h2">Stop guessing where to invest your time and money.</h2>
+    <p class="lead">An independent, professional evaluation of how your business runs, where it's losing time and money, and what needs to change to support your goals.</p>
+    <ul class="know"><li>What to fix, in what order, and why.</li><li>Whether automation and AI have earned a place in your business yet.</li><li>If they have, where to use them and how to do it safely.</li><li>Whether to implement it yourself, with our team or with a specialist partner.</li></ul>
+    <p class="aiwarn">Building AI tools and agents on an operation nobody has mapped means automating what you don't understand. The Assessment comes first.</p>
+    <details class="inside"><summary>What's included in your assessment?</summary>
+      <div class="r4">
+        <div><span class="n">Remediation</span><p>Every gap that needs fixing, and how.</p></div>
+        <div><span class="n">Risks</span><p>What could hurt the business, and what to mitigate first.</p></div>
+        <div><span class="n">Roadmap</span><p>The prioritized timeline for fixing it all.</p></div>
+        <div><span class="n">Readiness</span><p>Where AI fits, and whether your business is ready for it yet.</p></div>
+      </div>
+    </details>
+    <div class="ctas" style="margin-top:22px"><a href="https://calendly.com/28co/discovery" class="btn btn-amber" target="_blank" rel="noopener">Discuss your Operational Assessment</a></div>
+  </div>
+</div></section>
+
+<section id="ways" aria-labelledby="wy-h"><div class="wrap">
+  <div class="eyebrow">Ways to work with us</div>
+  <h2 id="wy-h" class="h2">Not every business needs a complete transformation.</h2>
+  <div class="bprow"><div><p class="lead">Sometimes you need clarity. Sometimes you need one thing fixed. Sometimes you need someone to rebuild the operation or lead it alongside you. These are different ways in, not steps you have to buy in order.</p>
+  <p class="bpline"><b>Whichever you need, it starts with the blueprint.</b> An architect doesn't start with the countertops. The Operational Assessment is your blueprint: it shows what to build and in what order, so the structure of your business is sound before anything new goes on top.</p></div>
+  <div class="bpmini"><svg viewBox="0 0 560 420" class="bpsvg" aria-hidden="true">
+<defs>
+<pattern id="hatch2" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" stroke="#e9dcc0" stroke-width="1.2"/></pattern>
+<pattern id="tile2" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0V14" fill="none" stroke="#e9dcc0" stroke-width=".4" opacity=".55"/></pattern>
+</defs>
+<rect width="560" height="420" fill="#1b2433"/>
+<g fill="none" stroke="#e9dcc0" stroke-linecap="square">
+<!-- dimension lines -->
+<g stroke-width=".8" opacity=".85"><path d="M90 26H500M90 20v12M500 20v12M60 70V330M54 70h12M54 330h12M530 120V330M524 120h12M524 330h12M110 362H300M110 356v12M300 356v12M330 362H500M330 356v12M500 356v12"/><path d="M94 26l8-3v6zM496 26l-8-3v6z" fill="#e9dcc0"/></g>
+<!-- outer walls with hatch -->
+<path d="M90 50H500V120H520V340H90Z" stroke-width="3"/>
+<path d="M90 50H500V56H96V334H514V126H500V120H520V340H90Z" fill="url(#hatch2)" stroke="none" opacity=".7"/>
+<!-- interior walls -->
+<g stroke-width="3"><path d="M210 50V150M210 180V250M90 150H170M240 150H330M330 50V110M330 140V250M90 250H190M230 250H330M420 120V340M330 200H420"/></g>
+<!-- tiled bath -->
+<rect x="96" y="156" width="110" height="90" fill="url(#tile2)" stroke="none"/>
+<!-- door swings -->
+<g stroke-width="1.2"><path d="M170 150a30 30 0 0 1 30 30M190 250a30 30 0 0 0 30 -30M330 110a30 30 0 0 1 30 30M420 280a26 26 0 0 0 -26 26"/><path d="M200 150v30M220 250v-30M360 110h-30M394 306h26" opacity=".6"/></g>
+<!-- stairs -->
+<g stroke-width="1"><path d="M240 180l60 40M232 192l60 40M246 172l60 40"/><path d="M244 184l-6 10M256 192l-6 10M268 200l-6 10M280 208l-6 10M292 216l-6 10"/></g>
+<!-- dashed room outlines -->
+<g stroke-width=".9" stroke-dasharray="5 4" opacity=".8"><rect x="226" y="66" width="90" height="70"/><rect x="346" y="66" width="140" height="44"/><rect x="346" y="214" width="62" height="110"/><rect x="434" y="140" width="72" height="190"/><rect x="104" y="264" width="216" height="62"/></g>
+<!-- windows -->
+<g stroke-width="2"><path d="M130 50h40M380 50h50M90 90v30M520 200v40M200 340h50"/></g>
+</g>
+<!-- numbered rooms -->
+<g font-family="DM Sans, system-ui, sans-serif" font-size="13" font-weight="600" fill="#e9dcc0" text-anchor="middle">
+<g fill="none" stroke="#e9dcc0" stroke-width="1.3"><circle cx="140" cy="100" r="13"/><circle cx="270" cy="100" r="13"/><circle cx="470" cy="240" r="13"/><circle cx="210" cy="296" r="13"/></g>
+<text x="140" y="105">1</text><text x="270" y="105">2</text><text x="470" y="245">4</text><text x="210" y="301">3</text>
+</g>
+<!-- dimension numbers -->
+<g font-family="DM Sans, system-ui, sans-serif" font-size="10" fill="#e9dcc0" opacity=".9" text-anchor="middle">
+<text x="295" y="18">15700</text><text x="205" y="378">6280</text><text x="415" y="378">8800</text>
+<text x="48" y="200" transform="rotate(-90 48 200)">10800</text><text x="546" y="225" transform="rotate(-90 546 225)">8800</text>
+</g>
+<!-- legend -->
+<g font-family="DM Sans, system-ui, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#e8a06a">
+<text x="90" y="404">1 ASSESS</text><text x="200" y="404">2 ACCELERATE</text><text x="318" y="404">3 TRANSFORM</text><text x="414" y="404">4 LEAD</text>
+</g>
+</svg>
+</div></div>
+  <div class="need4">
+    <article id="ways-assess"><span class="need">I need clarity.</span><b>Operational Assessment</b><p>Understand what's holding your business back and what to fix first.</p><a href="#assessment" class="go">What's in an Assessment →</a></article>
+    <article id="ways-accelerate"><span class="need">I need something fixed.</span><b>Operational Acceleration</b><p>One targeted project that fixes the bottleneck you already know about.</p><details><summary>See targeted projects</summary><ul class="proj">
           <li><a href="/ai-visibility/">AEO, SEO and GEO: get found by search and AI</a></li>
           <li><span>Inquiry to proposal: custom proposals without the pricing living in one person's head</span></li>
           <li><span>Hiring and onboarding system</span></li>
@@ -464,108 +648,16 @@ footer{border-top:1px solid #2b3850;background:var(--ink);color:#d9dee8;font-siz
           <li><span>Sales operations and pipeline</span></li>
           <li><span>Automate one manual workflow</span></li>
           <li><span>Team knowledge hub: your SOPs plus every decision and answer, searchable</span></li>
-        </ul>
-      </details>
-      <div class="out">Outcome · Momentum</div>
-      <a href="https://calendly.com/28co/discovery" class="cta-link" target="_blank" rel="noopener">Talk to us about a project →</a>
-    </article>
-    <article class="door">
-      <span class="tag">3 · Transform</span><h3>Operational Transformation</h3><p class="like">The full rebuild.</p>
-      <dl class="dd">
-        <div><dt>For when</dt><dd>The business has outgrown the way it runs.</dd></div>
-        <div><dt>What happens</dt><dd>We carry out the remediation plan from your Assessment. The scope comes from what the inspection found: sometimes it's reconfiguring a few rooms and knocking down a wall, sometimes it's taking things down to the studs. We fix the gaps, mitigate the risks, and work through the roadmap in order.</dd></div>
-        <div><dt>You walk away with</dt><dd>A business that runs on systems instead of on you, and is ready to scale, raise capital or sell.</dd></div>
-      </dl>
-      <div class="out">Outcome · Scale or sell</div>
-      <a href="https://calendly.com/28co/discovery" class="cta-link" target="_blank" rel="noopener">Book a discovery call →</a>
-    </article>
-    <article class="door wide">
-      <span class="tag">4 · Lead</span><h3>Operational Leadership</h3><p class="like">The estate manager.</p>
-      <dl class="dd">
-        <div><dt>For when</dt><dd>The systems exist, or are being built, and you need senior leadership to drive execution and accountability.</dd></div>
-        <div><dt>What happens</dt><dd>Fallon steps in as your fractional COO at the level of involvement you actually need. Not every business needs a COO every week.</dd></div>
-      </dl>
-      <div class="tiers">
-        <div><span class="lvl">Lighter touch</span><b>Executive Advisory</b><p>Monthly or quarterly. Strategic oversight and accountability without day-to-day involvement.</p><p class="use"><b>Example:</b> You run EOS. The quarterly meetings happen, but nothing moves between them. Fallon joins your quarterly planning and makes sure you leave with an implementation plan for every rock.</p></div>
-        <div><span class="lvl">On the leadership team</span><b>Fractional COO</b><p>A regular seat on your leadership team. Owns the operating rhythm, the priorities and the numbers, and keeps execution on track week to week.</p></div>
-        <div><span class="lvl">In the day to day</span><b>Embedded COO</b><p>Hands-on operations leadership with direct reports, running the operation while the systems and team mature underneath.</p></div>
-      </div>
-      <a href="/operations/fractional-coo/" class="cta-link">How fractional COO engagements work →</a>
-      <div class="out">Outcome · Execution</div>
-    </article>
+        </ul></details><a href="https://calendly.com/28co/discovery" target="_blank" rel="noopener" class="go">Talk to us about a project →</a></article>
+    <article id="ways-transform"><span class="need">I need to rebuild.</span><b>Operational Transformation</b><p>We carry out the plan from your Assessment and build the infrastructure your business needs, whether that's a few rooms or down to the studs.</p><a href="https://calendly.com/28co/discovery" target="_blank" rel="noopener" class="go">Book a discovery call →</a></article>
+    <article id="ways-lead"><span class="need">I need someone to lead.</span><b>Operational Leadership</b><p>Experienced operational leadership in your business: Executive Advisory, a Fractional COO or an Embedded COO.</p><a href="/operations/fractional-coo/" class="go">How fractional COO engagements work →</a></article>
   </div>
-
-<div class="tbl"><table>
-    <caption>The four ways to work with us, at a glance</caption>
-    <thead><tr><th scope="col">Way to work with us</th><th scope="col">Best when</th><th scope="col">You walk away with</th><th scope="col">Outcome</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">Operational Assessment</th><td>Something feels off, or you're about to invest in a rebuild, a hire or AI</td><td>The four R's: remediation, risks, roadmap and readiness</td><td>Clarity</td></tr>
-      <tr><th scope="row">Operational Acceleration</th><td>You already know the bottleneck</td><td>One problem solved, documented and handed to your team</td><td>Momentum</td></tr>
-      <tr><th scope="row">Operational Transformation</th><td>The business has outgrown the way it runs</td><td>A business that runs on systems instead of on you</td><td>Scale or sell</td></tr>
-      <tr><th scope="row">Operational Leadership</th><td>You need someone to drive execution and accountability</td><td>Executive Advisory, a Fractional COO or an Embedded COO</td><td>Execution</td></tr>
-    </tbody>
-  </table></div>
-
-  <div class="scoped">
-    <p><b>Every engagement is scoped to you.</b> Where you are, what you need, and the outcomes you're after decide the scope and the investment, not a fixed package. We'll tell you on the discovery call which way in fits, even when the answer is something smaller.</p>
-  </div>
-
-  <div class="diy">
-    <p><b>Rather start on your own?</b> The SOP Suite gives you the same documentation system our team uses with clients. $998, lifetime access.</p>
-    <a href="https://fallonscott.com/sop-suite.html" class="btn btn-ghost">Explore the SOP Suite</a>
-  </div>
+  <div class="scoped"><p><b>Every engagement is scoped to you.</b> Where you are, what you need and the outcomes you're after decide the scope and the investment. We'll tell you on the discovery call which way in fits, even when the answer is something smaller.</p></div>
 </div></section>
-
-
-<section class="rust" id="how" aria-labelledby="fw-h"><div class="wrap">
-  <div class="eyebrow">How we turn knowledge into freedom</div>
-  <h2 id="fw-h" class="h2" style="font-size:clamp(32px,4.4vw,48px);margin:12px 0 16px">Dump. Evaluate. Document. Delegate.</h2>
-  <p class="lead">Freedom doesn't exist until the business knows what you know. Right now it runs on what's in your head and in the heads of a few key people. Our job is to turn that individual knowledge into institutional knowledge the business owns, so delegation sticks, growth repeats and a sale is realistic. This is how we do it.</p>
-  <ol class="k4">
-    <li><span class="kn">Dump</span><ul class="dump"><li>Send the proposal</li><li>Book the new client</li><li>Order supplies</li><li>Run payroll</li><li>Approve invoices</li><li>Onboard the new hire</li><li>Follow up on leads</li><li>Schedule the team</li><li>Answer vendor questions</li><li>Close out the month</li></ul><p>Get every task, decision and workaround out of your head and your team's heads, exactly as it happens today, across the client journey and the employee journey.</p></li>
-    <li class="ev"><span class="kn">Evaluate</span><svg viewBox="0 0 220 120" aria-hidden="true" class="pmap">
-<rect x="4" y="8" width="56" height="26" rx="6"/><rect x="82" y="8" width="56" height="26" rx="6"/><rect x="160" y="8" width="56" height="26" rx="6" class="x"/>
-<rect x="4" y="86" width="56" height="26" rx="6"/><rect x="82" y="86" width="56" height="26" rx="6" class="hl"/><rect x="160" y="86" width="56" height="26" rx="6"/>
-<path d="M60 21h22M138 21h22M110 34v52M60 99h22M138 99h22" class="ln"/>
-<path d="M176 15l24 12M200 15l-24 12" class="xx"/>
-</svg><p>We lay everything out as one process map and evaluate it end to end: what's missing, what's wasted, where revenue leaks and where the business leans too hard on one person. This is the Operational Assessment.</p><a href="#ways">What the Assessment covers →</a></li>
-    <li><span class="kn">Document</span><svg viewBox="0 0 120 120" aria-hidden="true" class="sopsvg">
-<rect x="22" y="8" width="76" height="104" rx="8" class="pg"/><text x="60" y="34" text-anchor="middle">SOP</text>
-<path d="M36 50h48M36 62h48M36 74h36M36 86h44" class="ln"/><circle cx="86" cy="96" r="12" class="ok"/><path d="M80 96l4 4 8-8" class="tick"/>
-</svg><p>Only what's worth keeping gets written down, in the form it needs: SOPs for people, decision guides for judgment calls, system notes for anything automated.</p></li>
-    <li><span class="kn">Delegate</span><svg viewBox="0 0 200 120" aria-hidden="true" class="handsvg">
-<circle cx="34" cy="38" r="14" class="me"/><path d="M12 92c0-16 10-28 22-28s22 12 22 28" class="me"/>
-<path d="M66 60h52" class="arr"/><path d="M110 52l10 8-10 8" class="arr"/>
-<circle cx="160" cy="30" r="10" class="p"/><path d="M144 62c0-10 7-18 16-18s16 8 16 18" class="p"/>
-<rect x="144" y="76" width="32" height="26" rx="6" class="bot"/><circle cx="154" cy="89" r="3" class="eye"/><circle cx="166" cy="89" r="3" class="eye"/><path d="M160 76v-6" class="bot"/>
-</svg><p>Each process goes to a person, a system or AI, with clear ownership and decision rights, so nothing routes back to you.</p></li>
-  </ol>
-  <div class="skip">
-    <div class="bad">
-      <h4>Skip evaluation</h4>
-      <p class="flow">Dump → Document → Delegate</p>
-      <p>You write down whatever was dumped, duplicate steps and all. Your new hire gets a polished SOP for work that never needed to exist, and your AI automates the waste faster.</p>
-    </div>
-    <div class="good">
-      <h4>With evaluation</h4>
-      <p class="flow">Dump → <span class="e">Evaluate</span> → Document → Delegate</p>
-      <p>You document the business you should be running, not just the one you have. Fewer steps, clear owners, and work your team or AI can actually carry.</p>
-    </div>
-  </div>
-  
-  <p class="amp">A new hire won't fix a broken process that hasn't been properly documented or evaluated.<br>Neither will AI. Both will inherit the inefficient process and amplify it.</p>
-  <h3 class="choose">How do you want to get the knowledge out of your head?</h3>
-  <div class="dfy">
-    <div><span class="k">Done for you</span><b>Our team does it with you.</b><p>We run the dump, evaluate the full map, write the SOPs and hand each process to its owner, through an Operational Assessment and Transformation.</p><a href="https://calendly.com/28co/discovery" target="_blank" rel="noopener" class="btn btn-amber">Book a discovery call</a></div>
-    <div><span class="k">Do it yourself</span><b>The SOP Suite.</b><p>The do-it-yourself version of what we do in an engagement. Our founder walks you through the method on video, as if she were in the room, with the templates to dump, document and delegate at your own pace.</p><a href="https://fallonscott.com/sop-suite.html" class="btn btn-ghost">Explore the SOP Suite</a></div>
-  </div>
-</div></section>
-
-
 
 <section class="navy" aria-labelledby="pf-h"><div class="wrap proof">
   <div>
-    <div class="eyebrow">Proof, from our own business</div>
+    <div class="eyebrow">What it looks like when it works</div>
     <h2 id="pf-h" style="font-size:clamp(30px,4vw,42px);margin:12px 0 18px">From running it to owning it.</h2>
     <p style="color:#d9dee8;max-width:56ch">An all-inclusive wedding and event venue Fallon co-founded was supposed to be a passive investment. Then the market asked for all-inclusive weddings, revenue grew 11x in twelve months, and it took over Fallon's week. We mapped how the work actually happened, evaluated every step, and rebuilt the operation so the owners stopped being the operating system.</p>
     <p style="color:#d9dee8;max-width:56ch;margin-bottom:0">Same framework we use with every client. Same result we're after for you.</p>
@@ -580,7 +672,7 @@ footer{border-top:1px solid #2b3850;background:var(--ink);color:#d9dee8;font-siz
 <section id="end" aria-labelledby="end-h"><div class="wrap">
   <div class="eyebrow">Start with the end in mind</div>
   <div class="endgrid">
-    <div class="stat78"><div class="big">78<span>%</span></div><p>of business owners have no exit or succession plan.<br><small>Source: Exit Planning Institute</small></p></div>
+    <div class="stat78"><div class="big">78<span>%</span></div><p>of business owners don't have a formal transition team.<br><small>Source: <a href="https://exit-planning-institute.org/2023-soor-pc" target="_blank" rel="noopener">Exit Planning Institute, 2023 National State of Owner Readiness</a></small></p></div>
     <div>
       <h2 id="end-h" style="font-size:clamp(30px,4vw,44px);margin:0 0 14px;max-width:20ch">Every owner exits. Strong operations decide how.</h2>
       <p class="lead" style="font-size:18px">On purpose or by circumstance, every founder leaves the business someday. A succession plan isn't always a sale. Sometimes it's stepping back while the business keeps growing without you.</p>
@@ -602,23 +694,21 @@ footer{border-top:1px solid #2b3850;background:var(--ink);color:#d9dee8;font-siz
   <p class="partners">When the path is a sale, an investment or an acquisition, we bring in trusted partners in M&amp;A, private equity and capital, all working from the same plan.</p>
   <div class="ctas"><a href="https://fallonscott.com/built-to-transfer.html" class="btn btn-amber">See if your business is built to transfer</a><a href="https://calendly.com/28co/discovery" class="btn btn-ghost" target="_blank" rel="noopener">Book a discovery call</a></div>
 </div></section>
-
-<section class="bg-sand" aria-labelledby="dl-h"><div class="wrap">
-  <div class="eyebrow">What you walk away with</div>
-  <h2 id="dl-h" style="font-size:clamp(30px,4vw,42px);margin:12px 0 0;max-width:24ch">The pieces that make freedom stick.</h2>
-  <div class="del">
-    <div><b>Process maps</b><span>How work moves end to end, who owns each step and where it breaks.</span></div>
-    <div><b>SOPs and decision guides</b><span>Verified instructions your team follows without asking you.</span></div>
-    <div><b>A searchable knowledge hub</b><span>One controlled place your team goes for answers.</span></div>
-    <div><b>Clear decision rights</b><span>Who decides what, written down.</span></div>
-    <div><b>Automation where it earns its place</b><span>A trigger, a system or AI, chosen after the process is right.</span></div>
-    <div><b>Operational leadership</b><span>Someone in the operations seat holding the reins, so the fixes stick. On your team, or ours.</span></div>
+<section class="bg-paper" aria-labelledby="ld-h"><div class="wrap">
+  <div class="eyebrow">Where this takes you</div>
+  <h2 id="ld-h" style="font-size:clamp(30px,4vw,42px);margin:12px 0 14px">Operational maturity, one level at a time.</h2>
+  <p class="lead">This is the order we work in. We may work on more than one rung at a time, but we always start at the bottom: put out the fires, lay the foundation and get the founder free. Once those are in place, we move up. Skip the order and you end up going back, or you never reach operational maturity at all.</p>
+  <div class="pyr" role="list" aria-label="Operational maturity levels, top to bottom">
+    <a role="listitem" href="https://fallonscott.com/built-to-transfer.html" class="top" style="--w:40%"><b>Exit Optionality</b><span class="nw">Sell, step back or pass it on.</span><span class="nw">See what that takes →</span></a>
+    <div role="listitem" style="--w:50%"><b>Systems That Talk</b></div>
+    <div role="listitem" style="--w:62%"><b>The Second-in-Command</b></div>
+    <div role="listitem" style="--w:74%"><b>Founder Freedom</b><span>Decision rights, so calls get made without you</span></div>
+    <div role="listitem" style="--w:87%"><b>Foundation</b><span>The work written down</span></div>
+    <div role="listitem" style="--w:100%"><b>Fires Out</b><span>Stop the bleeding first</span></div>
   </div>
-  <p style="margin-top:32px;color:var(--muted);max-width:68ch">Need software that doesn't exist off the shelf? We lead the operational architecture for custom platforms and work alongside trusted development partners who build them. <a href="https://calendly.com/28co/discovery" target="_blank" rel="noopener">Talk to us about a build</a></p>
-  <div class="ctas" style="margin-top:24px"><a href="https://calendly.com/28co/discovery" class="btn btn-amber" target="_blank" rel="noopener">Book a discovery call</a></div>
+  <div class="ctas" style="margin-top:32px;justify-content:center"><a href="https://fallonscott.com/built-to-transfer.html" class="btn btn-amber">See what it takes to exit on your terms</a><a href="https://calendly.com/28co/discovery" class="btn btn-ghost" target="_blank" rel="noopener">Book a discovery call</a></div>
 </div></section>
-
-<section class="bg-paper" aria-labelledby="fq-h"><div class="wrap">
+<section class="bg-sand" aria-labelledby="fq-h"><div class="wrap">
   <div class="eyebrow">Questions</div>
   <h2 id="fq-h" style="font-size:clamp(30px,4vw,42px);margin:12px 0 0">What founders ask us</h2>
   <div class="faq">
@@ -629,21 +719,6 @@ footer{border-top:1px solid #2b3850;background:var(--ink);color:#d9dee8;font-siz
     <details><summary><h3>Can I do this myself?</h3></summary><p>Yes. The SOP Suite walks you through dumping and documenting on your own. The evaluation layer is where our team adds the most value, so many founders start with the Suite and bring us in after.</p></details>
     <details><summary><h3>Where do I start if I'm not sure what I need?</h3></summary><p>Take the 2-minute Gap Assessment or book a discovery call. We diagnose first, then recommend the right fix, even when it isn't us.</p></details>
   </div>
-</div></section>
-
-<section aria-labelledby="ld-h"><div class="wrap">
-  <div class="eyebrow">Where you are</div>
-  <h2 id="ld-h" style="font-size:clamp(30px,4vw,42px);margin:12px 0 14px">Operational maturity, one level at a time.</h2>
-  <p class="lead">Our goal is simple: make your business more operationally mature, and move it up one level at a time. You can't skip the foundation, and every level gives you back a little more freedom.</p>
-  <div class="pyr" role="list" aria-label="Operational maturity levels, top to bottom">
-    <a role="listitem" href="https://fallonscott.com/built-to-transfer.html" class="top" style="--w:40%"><b>Exit Optionality</b><span class="nw">Sell, step back or pass it on.</span><span class="nw">See what that takes →</span></a>
-    <div role="listitem" style="--w:50%"><b>Systems That Talk</b></div>
-    <div role="listitem" style="--w:62%"><b>The Second-in-Command</b></div>
-    <div role="listitem" style="--w:74%"><b>Founder Freedom</b><span>Decision rights, so calls get made without you</span></div>
-    <div role="listitem" style="--w:87%"><b>Foundation</b><span>The work written down</span></div>
-    <div role="listitem" style="--w:100%"><b>Fires Out</b><span>Stop the bleeding first</span></div>
-  </div>
-  <div class="ctas" style="margin-top:32px;justify-content:center"><a href="https://fallonscott.com/built-to-transfer.html" class="btn btn-amber">See what it takes to exit on your terms</a><a href="https://calendly.com/28co/discovery" class="btn btn-ghost" target="_blank" rel="noopener">Book a discovery call</a></div>
 </div></section>
 <section class="navy close" aria-labelledby="cl-h"><div class="wrap">
   <div class="eyebrow">Stay ready</div>
