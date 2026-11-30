@@ -461,6 +461,23 @@ mark.chk{background:#fde7c4;outline:2px dashed #e8a06a;outline-offset:2px;color:
 </style>
 <style id="sx2-css">.sx-sets{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.sx-sets button{border:0;background:transparent;padding:4px 2px;margin-right:10px;font:600 13.5px var(--sans);color:var(--muted);cursor:pointer;border-bottom:2px solid transparent}.sx-sets button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--amber)}.sx-sets button:focus-visible{outline:3px solid var(--amber-lt);outline-offset:2px}</style>
 <style id="cmpt-icons">.cmpt .yes{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:26px;border-radius:50%;background:#e3f1e8;color:#1f6b3f;font-weight:800}.cmpt .yes.num{border-radius:999px;padding:0 8px}.cmpt .no{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#f6e3e1;color:#a3261c;font-weight:800;font-size:13px}</style>
+<style id="rep2-css">
+.rl{margin:18px 0 8px;font:700 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--amber-dk)}
+.know2{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.know2 li{padding-left:28px;position:relative}.know2 li::before{content:"✓";position:absolute;left:4px;color:#1f6b3f;font-weight:800}
+.fine{margin:14px 0 0;font-size:13.5px;color:var(--muted)}
+.rep2{border-radius:20px;overflow:hidden;box-shadow:0 26px 50px -30px rgba(27,36,51,.55);border:1px solid var(--line)}
+.rc2{background:var(--ink);color:var(--cream);padding:24px}
+.rc2 .pf{display:block;font:700 11.5px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--amber-lt)}
+.rc2>b{display:block;font:600 26px var(--serif);margin:4px 0}.rc2 .meta{font-size:13.5px;color:#aab4c6}
+.dial2{display:flex;align-items:baseline;gap:8px;margin:16px 0}.dial2 b{font:600 52px var(--serif);color:var(--amber-lt)}.dial2 span{color:#aab4c6}.dial2 em{font-style:normal;background:#3a2a1a;color:var(--amber-lt);border-radius:999px;padding:3px 12px;font-weight:700;font-size:13.5px;margin-left:6px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.g3 div{background:#222d42;border-radius:10px;padding:10px 12px}.g3 b{display:block;font:600 24px var(--serif)}.g3 span{font-size:13px;color:#c4cad6}
+.named{margin:14px 0 0;color:#fff}
+.rb2{background:var(--paper);padding:18px 24px 22px}
+.rb2 .grp{margin:6px 0 8px;font:700 11.5px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--amber-dk)}
+.chips2{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.chips2 span{background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13.5px}
+.fx2{margin:0;padding-left:20px;font-size:15px;display:grid;gap:4px}
+</style>
 </head>
 <body>
 <header><div class="wrap hd">
@@ -603,7 +620,7 @@ mark.chk{background:#fde7c4;outline:2px dashed #e8a06a;outline-offset:2px;color:
   <div class="eyebrow">How it works</div>
   <h2 id="how-h" class="h2">Four steps. Two approvals from you.</h2>
   <ol class="steps">
-    <li><span class="n">1</span><b>Score</b><p>We run your Get Found Score: where you show up, where you don't, and who AI names instead.</p></li>
+    <li><span class="n">1</span><b>Score</b><p>We run your Get Found Score: your readiness for search and AI, what ChatGPT, Claude, Gemini and Perplexity say, and who they name instead.</p></li>
     <li><span class="n">2</span><b>Strategy</b><p>We show you what we'll fix and why.</p><span class="ok">Your approval</span></li>
     <li><span class="n">3</span><b>Build and preview</b><p>You give our team access to your site and listings, and we do the setup. You see it before it goes live.</p><span class="ok">Your approval</span></li>
     <li><span class="n">4</span><b>Publish and report</b><p>We publish, resubmit to search, and send your new score.</p></li>
@@ -665,26 +682,40 @@ mark.chk{background:#fde7c4;outline:2px dashed #e8a06a;outline-offset:2px;color:
 
 <section class="bg-paper" id="sample" aria-labelledby="smp-h"><div class="wrap smp">
   <div>
-    <div class="eyebrow">See what you get</div>
-    <h2 id="smp-h" class="h2">What a Get Found Score looks like.</h2>
-    <p class="lead" style="font-size:18px">The score separates two things: how ready your site is for search and AI, and whether AI tools actually name you today. A technically sound site isn't always being cited yet.</p>
+    <div class="eyebrow">Your free Get Found Score</div>
+    <h2 id="smp-h" class="h2">See where you stand, and who AI names instead of you.</h2>
+    <p class="lead" style="font-size:18px">Tell us your website, what you do and your city. We check how ready your site is for search and AI, then ask ChatGPT, Claude, Gemini and Perplexity the questions your customers ask.</p>
+    <p class="rl">Your report shows</p>
+    <ul class="know2">
+      <li>An overall score out of 100, graded from At risk to Strong</li>
+      <li>Three scores: Be found, Be the answer and Be cited</li>
+      <li>How often each AI assistant named you when customers searched for what you do</li>
+      <li>Whether AI can describe your business at all</li>
+      <li>The businesses AI recommended instead of you</li>
+      <li>The five fixes that matter most, plus every check we ran on your page</li>
+      <li>What we'd recommend, and what's optional</li>
+    </ul>
     <div class="ctas" style="margin-top:22px"><a href="https://score.f28co.com/" class="btn btn-amber">Take our free Get Found Score</a></div>
+    <p class="fine">A readiness check, not a ranking guarantee. AI answers vary with wording and change over time.</p>
   </div>
-  <div class="rep" aria-label="Illustrative sample report">
-    <div class="rh"><div><span>Get Found Score</span><b>Sample Business Co.</b><em>Illustrative report</em></div><div class="tot"><b>48</b>/100</div></div>
-    <p class="grp">Technical readiness</p>
-    <div class="bar"><span>Search foundations</span><i style="--v:65%"></i><b>65</b></div>
-    <div class="bar"><span>Answer readiness</span><i style="--v:45%"></i><b>45</b></div>
-    <div class="bar"><span>Business information</span><i style="--v:52%"></i><b>52</b></div>
-    <p class="grp">Observed AI visibility</p>
-    <div class="bar"><span>Named or cited by AI</span><i style="--v:30%"></i><b>30</b></div>
-    <p class="pri"><b>Priority opportunities:</b> clarify service pages, answer common buyer questions and correct inconsistent business listings.</p>
+  <div class="rep2" aria-label="Illustrative sample report">
+    <div class="rc2"><span class="pf">Prepared for</span><b>Sample Business Co.</b><span class="meta">HVAC repair · Atlanta · Illustrative report</span>
+      <div class="dial2"><b>48</b><span>/ 100</span><em>At risk</em></div>
+      <div class="g3"><div><b>71</b><span>Be found</span></div><div><b>44</b><span>Be the answer</span></div><div><b>32</b><span>Be cited</span></div></div>
+      <p class="named">AI assistants named you in <b>2 of 16</b> answers.</p>
+    </div>
+    <div class="rb2">
+      <p class="grp">Named instead of you</p>
+      <div class="chips2"><span>Competitor A · 5×</span><span>Competitor B · 3×</span><span>Competitor C</span></div>
+      <p class="grp">Top fixes</p>
+      <ol class="fx2"><li>Open each service page with a direct answer</li><li>Add business identity markup</li><li>Mark up your FAQs so AI can read them</li></ol>
+    </div>
   </div>
 </div></section>
 <section class="navy close" id="score" aria-labelledby="cl-h"><div class="wrap">
   <div class="eyebrow">Get Found Score</div>
   <h2 id="cl-h">See who AI names when your customers ask.</h2>
-  <p style="color:#d9dee8;max-width:58ch;margin:0 0 30px">The free Get Found Score shows how ready your business is for search and AI, and who AI names instead of you. It takes about 30 seconds.</p>
+  <p style="color:#d9dee8;max-width:58ch;margin:0 0 30px">The free Get Found Score checks how ready your site is for search and AI, asks four AI assistants what your customers ask, and shows who they name instead of you. It takes about 30 seconds.</p>
   <div class="ctas"><a href="https://score.f28co.com/" class="btn btn-amber">Take our free Get Found Score</a><a href="https://calendly.com/28co/discovery" target="_blank" rel="noopener" class="btn btn-line">Book a scoping call</a></div>
   <p style="color:#d9dee8;margin:28px 0 0">Your operations are ready to grow. <a href="/operations/" style="color:var(--amber-lt)">See how we build the rest of the business →</a></p>
 </div></section>
