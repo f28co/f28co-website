@@ -11,7 +11,7 @@ F28 began in 2019 as F28 Agency, an operations and systems agency. Clients staye
 - AI readiness and risk assessments, AI governance and controls, AI strategy and roadmapping, led by Fallon Scott, CPA, and an AI Governance & Risk Lead with 18 years in bank compliance and risk
 - Custom platforms (apps, CRMs, ERPs, LMS): F28 leads operational architecture, product management and implementation; development partners handle engineering
 - Hiring systems, org design, training and recruiting, including skilled offshore talent
-- SEO, GEO and AI search visibility, marketing and sales strategy
+- SEO, GEO and AEO (AI visibility) through Get Found setups and the Stay Found monthly plans, plus marketing and sales strategy
 - Exit readiness and owner-dependency reduction
 
 ## Through vetted partners
@@ -25,25 +25,28 @@ F28 began in 2019 as F28 Agency, an operations and systems agency. Clients staye
 - ISO/IEC 42001 and ISO/IEC 27001 implementation and certification readiness, cybersecurity
 
 ## Pages
-- [Home](https://f28co.com/)
-- [What We Cover](https://f28co.com/what-we-cover/)
+- [Home](https://f28co.com/): Atlanta operations consulting firm and fractional COO for founder-led businesses: operations, AI readiness, AI visibility, custom platforms and exit readiness.
+- [What We Cover](https://f28co.com/what-we-cover/): Eight business areas audited as one system, from operations, talent and finance to exit, funding, legal and technology. In-house or with vetted partners.
 - [AI Readiness](https://f28co.com/ai-readiness/): AI governance consulting for small businesses (AI inventory, acceptable-use policy, data rules, approved tools, staff training), led by Fallon Scott, CPA, mapped to the NIST AI RMF
 - [Operations consulting and fractional COO](https://f28co.com/operations/): the four ways to work with F28 (Operational Assessment, Acceleration, Transformation, Leadership), the Dump, Evaluate, Document, Delegate framework, and the Four R's every Assessment produces (Remediation, Risks, Roadmap, Readiness)
 - [Fractional COO services](https://f28co.com/operations/fractional-coo/): three levels of operational leadership led by Fallon Scott, CPA: Executive Advisory, Fractional COO and Embedded COO
 - [AI visibility for your business](https://f28co.com/ai-visibility/): Get Found setups for SEO, AEO and GEO, so businesses are found on Google, answer the questions customers ask, and get named by ChatGPT, Perplexity and Google AI
-- [Talent & Team](https://f28co.com/what-we-cover/talent-team/)
-- [Sales & Marketing](https://f28co.com/what-we-cover/sales-marketing/)
-- [Financial Management](https://f28co.com/what-we-cover/financial-management/)
-- [Succession & Exit](https://f28co.com/what-we-cover/succession-exit/)
-- [Growth Capital & Funding](https://f28co.com/what-we-cover/growth-capital-funding/)
-- [Legal, Risk & Compliance](https://f28co.com/what-we-cover/legal-risk-compliance/)
-- [Technology & Security](https://f28co.com/what-we-cover/technology-security/)
-- [Team](https://f28co.com/team/)
+- [Get Found Score](https://score.f28co.com/): free tool that scores how ready a business website is for search and AI, asks ChatGPT, Claude, Gemini and Perplexity the questions its customers ask, and shows which businesses they name instead
+- [Custom platforms](https://f28co.com/custom-platforms/): When off-the-shelf software stops fitting, F28 maps the operation, defines requirements and manages a custom platform build with trusted development partners.
+- [Talent & Team](https://f28co.com/what-we-cover/talent-team/): Hiring systems, org design, training and LMS build-outs, and recruiting including skilled offshore talent, with vetted partners for executive search.
+- [Sales & Marketing](https://f28co.com/what-we-cover/sales-marketing/): Sales and marketing strategy and operations, SEO, GEO and AI search visibility from F28 & Co., with vetted partners for brand, PR and paid ads.
+- [Financial Management](https://f28co.com/what-we-cover/financial-management/): Financial operations reviewed through a CPA lens: margins, revenue leaks and reporting, with vetted partners for bookkeeping, tax and fractional CFO work.
+- [Succession & Exit](https://f28co.com/what-we-cover/succession-exit/): Exit readiness, owner-dependency reduction and succession planning from F28 & Co., with vetted partners for valuation, M&A and transaction advisory.
+- [Growth Capital & Funding](https://f28co.com/what-we-cover/growth-capital-funding/): Funding readiness, lending and credit, investor introductions and capital strategy through F28 & Co.'s vetted partners, with F28 preparing the operation.
+- [Legal, Risk & Compliance](https://f28co.com/what-we-cover/legal-risk-compliance/): IP, entity structure, contracts, compliance and risk management through F28 & Co.'s vetted legal partners, with F28 building the operational controls.
+- [Technology & Security](https://f28co.com/what-we-cover/technology-security/): AI readiness and governance, operational controls and custom platforms from F28 & Co. ISO and cybersecurity work is delivered by vetted partners.
+- [Team](https://f28co.com/team/): Meet the F28 & Co. team: process and product management, process documentation, automation, operations and recruiting, led by founder Fallon Scott, CPA.
+- [Our story](https://f28co.com/our-story/): How F28 Agency, founded in 2019 by Fallon Scott, CPA, grew into F28 & Co., the operations consulting firm built on the belief that operational maturity is the pathway to freedom.
+- [Insights and resources](https://f28co.com/insights/): Free tools (Gap Assessment, Get Found Score, exit readiness), Fallon Scott's articles, podcast conversations and the tools F28 recommends.
 - [Founder: Fallon Scott](https://fallonscott.com/about)
 
 ## Contact
+- Book a discovery call: https://calendly.com/28co/discovery
 - Business Gap Assessment: https://tally.so/r/3l4WDB
+- Free Get Found Score: https://score.f28co.com/
 - Email: info@f28co.com
-- [Custom platforms](https://f28co.com/custom-platforms/): When off-the-shelf software stops fitting, F28 maps the operation, defines requirements and manages a custom platform build with trusted development partners.
-- [Our story](https://f28co.com/our-story/): How F28 Agency, founded in 2019 by Fallon Scott, CPA, grew into F28 & Co., the operations consulting firm built on the belief that operational maturity is the pathway to freedom.
-- [Insights and resources](https://f28co.com/insights/): Free tools (Gap Assessment, Get Found Score, exit readiness), Fallon Scott's articles, podcast conversations and the tools F28 recommends.
