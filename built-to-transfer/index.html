@@ -484,16 +484,19 @@ footer.f28f{border-top:1px solid #2b3850;background:#1b2433;color:#d9dee8;font:4
 <section class="about" id="about">
   <div class="wrap about-grid">
     <div class="photo-stack">
-      <div class="photo-frame">
-        <img src="/images/btt/about-operator.jpg" alt="Fallon Scott, founder of F28 &amp; Co." loading="lazy" />
-        <div class="photo-cap">Fallon Scott &middot; CPA, founder of F28 &amp; Co.</div>
-      </div>
-      <div class="photo-frame rot-frame">
+      <div class="photo-frame rot-frame" data-caps="Fallon telling her grandfather's story on stage in Austin|Fallon Scott &middot; CPA, founder of F28 &amp; Co.">
         <div class="rot-imgs">
-          <img id="rot0" class="on" src="/images/btt/grandfather-dumptruck.jpg" alt="Fallon's grandfather with his dump truck in Houston" loading="lazy" />
-          <img id="rot1" src="/images/btt/fallon-grandfather-2016.jpg" alt="Fallon with her grandfather, 2016" loading="lazy" />
+          <img class="on" src="/images/btt/fallon-stage-austin.jpg" alt="Fallon Scott on stage in Austin with a photo of her grandfather beside his dump truck on the screen behind her" loading="lazy" />
+          <img src="/images/btt/fallon-orange-suit.jpg" alt="Fallon Scott, founder of F28 &amp; Co." loading="lazy" />
         </div>
-        <div class="photo-cap" id="rotCap">J.E. Johnson, Fallon's grandfather &middot; Houston</div>
+        <div class="photo-cap">Fallon telling her grandfather's story on stage in Austin</div>
+      </div>
+      <div class="photo-frame rot-frame" data-caps="J.E. Johnson, Fallon's grandfather &middot; Houston|Fallon with her grandfather &middot; 2016">
+        <div class="rot-imgs">
+          <img class="on" src="/images/btt/grandfather-dumptruck.jpg" alt="Fallon's grandfather with his dump truck in Houston" loading="lazy" />
+          <img src="/images/btt/fallon-grandfather-2016.jpg" alt="Fallon with her grandfather, 2016" loading="lazy" />
+        </div>
+        <div class="photo-cap">J.E. Johnson, Fallon's grandfather &middot; Houston</div>
       </div>
     </div>
     <div>
@@ -642,17 +645,17 @@ function finish(){
 }
 
 (function(){
-  var imgs=[document.getElementById('rot0'),document.getElementById('rot1')];
-  var caps=['J.E. Johnson, my grandfather · Houston','With my grandfather · 2016'];
-  var cap=document.getElementById('rotCap');
-  if(!imgs[0]||!imgs[1]||!cap) return;
-  var idx=0;
-  setInterval(function(){
-    imgs[idx].classList.remove('on');
-    idx=(idx+1)%2;
-    imgs[idx].classList.add('on');
-    cap.textContent=caps[idx];
-  },4500);
+  var tmp=document.createElement('textarea');
+  document.querySelectorAll('.rot-frame').forEach(function(fr,n){
+    var imgs=fr.querySelectorAll('.rot-imgs img'), cap=fr.querySelector('.photo-cap');
+    tmp.innerHTML=fr.getAttribute('data-caps')||''; var caps=tmp.value.split('|');
+    if(imgs.length<2||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var idx=0;
+    setTimeout(function(){setInterval(function(){
+      imgs[idx].classList.remove('on'); idx=(idx+1)%imgs.length; imgs[idx].classList.add('on');
+      if(cap&&caps[idx]) cap.textContent=caps[idx];
+    },4500)},n*2250);
+  });
 })();
 
 render();
