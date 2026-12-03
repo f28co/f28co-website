@@ -140,6 +140,21 @@ footer.site-foot .sf-links a{color:rgba(245,241,234,.85);text-decoration:none}
 footer.site-foot .sf-links a:hover{color:var(--gold)}
 footer.site-foot .sf-copy{font-size:13px;color:rgba(245,241,234,.45)}
 
+.cap{background:var(--ink);color:var(--paper);border-radius:8px;padding:44px;margin:0 0 56px;position:relative;overflow:hidden}
+.cap::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 90% 0%,rgba(180,83,9,.16),transparent 55%);pointer-events:none}
+.cap>*{position:relative;z-index:1}
+.cap .eyebrow{color:var(--gold)}.cap .eyebrow::before{background:var(--gold)}
+.cap h3{font-family:'Fraunces',serif;font-size:clamp(28px,3.4vw,38px);font-weight:340;letter-spacing:-.02em;line-height:1.12;margin-bottom:12px;text-wrap:balance}
+.cap p{font-size:19px;line-height:1.5;color:rgba(245,241,234,.86);margin-bottom:26px;max-width:600px}
+.cap-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cap-form input{font-family:'Inter',sans-serif;font-size:19px;padding:18px 20px;border:2px solid rgba(243,217,167,.3);border-radius:6px;background:var(--paper);color:var(--ink);min-width:0;width:100%}
+.cap-form input:focus{outline:none;border-color:var(--gold)}
+.cap-form .btn{grid-column:1/-1;justify-content:center;font-size:20px;padding:20px 28px}
+.cap-err{color:var(--gold);font-size:16px;margin-top:14px}
+.cap-err[hidden]{display:none}
+.cap-done{display:none}.cap.done .cap-live{display:none}.cap.done .cap-done{display:block}
+.cap.done p{margin-bottom:0}
+@media(max-width:860px){.cap{padding:32px 24px}.cap-form{grid-template-columns:1fr}}
 .hidden{display:none!important}
 @media(max-width:860px){
   body{font-size:19px}
@@ -266,7 +281,29 @@ footer.f28f{border-top:1px solid #2b3850;background:#1b2433;color:#d9dee8;font:4
     </div>
     <p class="score-verdict" id="verdict"></p>
 
-    <h2>Your score, by area</h2>
+    <div class="cap" id="cap">
+      <div class="cap-live">
+        <div class="eyebrow">Your report</div>
+        <h3>Get your report by email.</h3>
+        <p>Your scores, plus the first move for each area. Something you can start on right away.</p>
+        <form class="cap-form" id="capForm">
+          <input name="first_name" placeholder="First name" required autocomplete="given-name" aria-label="First name" />
+          <input type="email" name="email" placeholder="Email" required autocomplete="email" aria-label="Email" />
+          <input name="business" placeholder="Business name (optional)" autocomplete="organization" aria-label="Business name" />
+          <input type="tel" name="phone" placeholder="Phone (optional)" autocomplete="tel" aria-label="Phone" />
+          <p hidden><label>Leave this empty: <input name="bot-field" /></label></p>
+          <button type="submit" class="btn gold">Email me my report <span class="arrow">&rarr;</span></button>
+        </form>
+        <div class="cap-err" id="capErr" hidden>Something went wrong. Email info@f28co.com and I'll get you sorted.</div>
+      </div>
+      <div class="cap-done">
+        <div class="eyebrow">Received</div>
+        <h3>Your report is on the way.</h3>
+        <p>Check your inbox in the next few minutes. If you don't see it, look in spam or promotions.</p>
+      </div>
+    </div>
+
+<h2>Your score, by area</h2>
     <div class="area-list" id="areaList"></div>
 
     <div class="fixfirst">
@@ -311,6 +348,28 @@ footer.f28f{border-top:1px solid #2b3850;background:#1b2433;color:#d9dee8;font:4
     </div>
   </div>
 </section>
+
+<form name="exit-readiness" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input name="first_name" />
+  <input name="email" />
+  <input name="business" />
+  <input name="phone" />
+  <input name="source" />
+  <input name="industry" />
+  <input name="revenue_band" />
+  <input name="profit_band" />
+  <input name="total_score" />
+  <input name="score_dependency" />
+  <input name="score_systems" />
+  <input name="score_revenue" />
+  <input name="score_financial" />
+  <input name="score_customers" />
+  <input name="top_fixes" />
+  <input name="answers" />
+  <input name="page_url" />
+  <input name="bot-field" />
+  <textarea name="answers_long"></textarea>
+</form>
 
 <footer class="f28f"><div class="f28w f28ft">
   <div>© 2026 F28 &amp; Co. · The operations consulting firm founded and led by Fallon Scott, CPA<br><a href="mailto:info@f28co.com">info@f28co.com</a></div>
@@ -525,10 +584,37 @@ function finish(){
   el('valAfter').textContent = fmtM(after*0.9)+' to '+fmtM(after*1.1);
   el('valGap').textContent = fmtK(gap*0.85)+' to '+fmtK(gap*1.15);
 
+  LEAD = {
+    source:'Full assessment',
+    industry:'', revenue_band:'',
+    profit_band:contextQ[0].a[ctxAns[0]] || '',
+    total_score:total,
+    score_dependency:Math.round(areaScores[0]), score_systems:Math.round(areaScores[1]),
+    score_revenue:Math.round(areaScores[2]), score_financial:Math.round(areaScores[3]), score_customers:Math.round(areaScores[4]),
+    top_fixes:worst.map(w=>w.area.name).join(', '),
+    answers:AREAS.map((ar,ai)=>ar.qs.map((qq,qi)=>qq.q+' '+((qq.a.find(x=>x[1]===scores[ai][qi])||[''])[0])).join('\n')).join('\n')
+  };
+
   el('quiz').classList.add('hidden');
   el('results').classList.remove('hidden');
   window.scrollTo(0,0);
 }
+
+let LEAD={};
+(function(){
+  var f=document.getElementById('capForm'); if(!f) return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!f.checkValidity()){f.reportValidity();return;}
+    var data={'form-name':'exit-readiness'};
+    new FormData(f).forEach(function(v,k){data[k]=v;});
+    Object.assign(data,LEAD,{page_url:location.href});
+    var btn=f.querySelector('button');btn.disabled=true;btn.style.opacity=.6;
+    fetch('/built-to-transfer/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(data).toString()})
+      .then(function(r){if(!r.ok) throw new Error(r.status);document.getElementById('cap').classList.add('done');})
+      .catch(function(){btn.disabled=false;btn.style.opacity='';document.getElementById('capErr').hidden=false;});
+  });
+})();
 
 render();
 </script>
