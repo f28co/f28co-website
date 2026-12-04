@@ -11,3 +11,7 @@
 /what-we-cover/operations-process   /operations/   301
 /what-we-cover/operations-process/*  /operations/   301
 
+
+# Built to Transfer domain (applies if builttotransfer.com is attached to this Netlify site)
+https://builttotransfer.com/*  https://f28co.com/built-to-transfer/  301!
+https://www.builttotransfer.com/*  https://f28co.com/built-to-transfer/  301!

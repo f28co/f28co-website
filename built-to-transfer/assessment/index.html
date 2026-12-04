@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>The Full Exit-Readiness Assessment | Built to Transfer</title>
+<link rel="canonical" href="https://f28co.com/built-to-transfer/assessment/" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2433'/%3E%3Ctext x='32' y='42' font-family='Georgia' font-size='26' fill='%23f5f1ea' text-anchor='middle'%3EF28%3C/text%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="The full Exit-Readiness Assessment: 25 questions across the five areas a buyer or successor actually evaluates, scored out of 100, with what to fix first." />
+<meta name="robots" content="index, follow" />
+<meta name="theme-color" content="#1a1f2e" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..900,0..100&family=Inter:wght@300;400;500;600;700&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ink:#1a1f2e;--ink-2:#2a3142;--ink-soft:#3d4456;
+  --paper:#f5f1ea;--paper-2:#ede7dc;
+  --rule:#d8cfbf;
+  --muted:#6b7280;
+  --accent:#b45309;--accent-2:#8b3a07;--accent-deep:#6d2d05;
+  --gold:#f3d9a7;
+  --red:#a8321f;--red-soft:#f5ded9;
+  --amber-warn:#9a5a12;--amber-soft:#f7ecd6;
+  --green:#2f6b45;--green-soft:#dbe8df;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:20px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.narrow{max-width:840px;margin:0 auto;padding:0 32px}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--accent-2);display:inline-flex;align-items:center;gap:14px;margin-bottom:24px}
+.eyebrow::before{content:"";width:32px;height:1px;background:var(--accent-2)}
+.eyebrow.center{justify-content:center}
+
+nav.top{border-bottom:1px solid var(--rule);padding:20px 0;background:rgba(245,241,234,.9);backdrop-filter:blur(10px);position:sticky;top:0;z-index:50}
+.nav-in{max-width:1120px;margin:0 auto;padding:0 32px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo{font-family:'Fraunces',serif;font-size:23px;font-weight:600;letter-spacing:-.01em}
+.logo .dot{color:var(--accent)}
+.logo .tf{color:var(--accent-2)}
+.nav-back{font-size:16px;font-weight:600;color:var(--ink);text-decoration:none}
+.nav-back:hover{color:var(--accent-2)}
+
+.btn{display:inline-flex;align-items:center;gap:11px;background:var(--accent-2);color:var(--paper);font-family:'Inter',sans-serif;font-size:21px;font-weight:600;padding:22px 44px;border:2px solid var(--accent-2);border-radius:999px;cursor:pointer;text-decoration:none;transition:background .18s,border-color .18s,transform .18s;text-align:center}
+.btn .arrow{transition:transform .2s}
+.btn:hover{background:var(--accent-deep);border-color:var(--accent-deep)}
+.btn:hover .arrow{transform:translateX(5px)}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn.gold{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.btn.gold:hover{background:#e8c98d;border-color:#e8c98d}
+.btn.block{display:flex;width:100%;justify-content:center;font-size:19px;padding:19px 24px}
+.btn-note{font-size:17px;color:var(--ink-soft);margin-top:18px}
+
+/* INTRO */
+.intro{padding:96px 0 40px;text-align:center}
+.intro h1{font-family:'Fraunces',serif;font-weight:340;font-size:clamp(42px,6vw,74px);line-height:1.04;letter-spacing:-.025em;margin-bottom:22px;text-wrap:balance}
+.intro .lede{font-size:23px;line-height:1.5;color:var(--ink-soft);max-width:660px;margin:0 auto 20px;text-wrap:pretty}
+.intro-meta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:0 0 40px}
+.chip{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-2);border:1px solid var(--rule);border-radius:100px;padding:9px 18px}
+
+/* QUIZ */
+.quiz{padding:64px 0 96px;scroll-margin-top:80px}
+.prog-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:14px}
+.prog-section{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-2);font-weight:500}
+.prog-count{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.08em;color:var(--muted)}
+.bar{height:8px;background:var(--rule);border-radius:4px;overflow:hidden;margin-bottom:14px}
+.bar-fill{height:100%;background:var(--accent-2);transition:width .35s ease}
+.seg-row{display:flex;gap:8px;margin-bottom:48px}
+.seg{flex:1;height:5px;border-radius:3px;background:var(--rule);transition:background .3s}
+.seg.done{background:var(--accent-2)}
+.seg.active{background:var(--accent)}
+.q-text{font-family:'Fraunces',serif;font-size:clamp(28px,3.8vw,44px);line-height:1.15;font-weight:340;letter-spacing:-.02em;margin-bottom:36px;text-wrap:balance}
+.opts{display:flex;flex-direction:column;gap:14px}
+.opt{background:#fff;border:2px solid var(--rule);border-radius:6px;padding:22px 26px;font-size:20px;font-weight:500;font-family:'Inter',sans-serif;color:var(--ink);text-align:left;cursor:pointer;transition:border-color .15s,background .15s,transform .12s;min-height:44px}
+.opt:hover{border-color:var(--accent-2);transform:translateY(-1px)}
+.opt:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.back-link{margin-top:28px;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:none;border:none;cursor:pointer;padding:6px 0}
+.back-link:hover{color:var(--accent-2)}
+.back-link[hidden]{display:none}
+
+/* RESULTS */
+.results{padding:80px 0 96px}
+.score-head{text-align:center;margin-bottom:14px}
+.score-num{font-family:'Fraunces',serif;font-size:clamp(90px,13vw,132px);font-weight:340;line-height:1;color:var(--accent-2);letter-spacing:-.04em}
+.score-den{font-family:'Fraunces',serif;font-size:40px;color:var(--muted);font-weight:340}
+.score-verdict{font-family:'Fraunces',serif;font-size:clamp(24px,3.2vw,36px);font-weight:340;font-style:italic;line-height:1.24;color:var(--ink);max-width:740px;margin:0 auto 60px;text-align:center;text-wrap:balance}
+h2{font-family:'Fraunces',serif;font-size:clamp(32px,4.4vw,50px);line-height:1.08;font-weight:340;letter-spacing:-.02em;margin-bottom:28px;text-wrap:balance}
+.area-list{border-top:1px solid var(--rule);margin-bottom:56px}
+.area-row{padding:26px 2px;border-bottom:1px solid var(--rule)}
+.area-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:6px}
+.area-name{font-size:22px;font-weight:600}
+.area-right{display:flex;align-items:baseline;gap:16px;white-space:nowrap}
+.area-score{font-family:'Fraunces',serif;font-size:30px;font-weight:340}
+.area-score small{font-size:18px;color:var(--muted)}
+.area-desc{font-size:16px;color:var(--ink-soft);margin-bottom:16px}
+.area-track{height:10px;background:var(--rule);border-radius:5px;overflow:hidden}
+.area-fill{height:100%;border-radius:5px;transition:width .5s ease}
+.pill{font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;padding:7px 15px;border-radius:100px}
+.pill-high{background:var(--red-soft);color:var(--red)}
+.pill-mod{background:var(--amber-soft);color:var(--amber-warn)}
+.pill-good{background:var(--green-soft);color:var(--green)}
+
+.fixfirst{background:var(--paper-2);border:1px solid var(--rule);border-radius:8px;padding:44px;margin-bottom:32px}
+.fixfirst .eyebrow{margin-bottom:18px}
+.fixfirst h3{font-family:'Fraunces',serif;font-size:clamp(26px,3.2vw,36px);font-weight:340;letter-spacing:-.02em;margin-bottom:24px}
+.fix-item{display:flex;gap:20px;padding:20px 0;border-top:1px solid var(--rule)}
+.fix-rank{font-family:'JetBrains Mono',monospace;font-size:15px;color:var(--accent-2);font-weight:500;flex-shrink:0;padding-top:4px}
+.fix-body h4{font-size:20px;font-weight:600;margin-bottom:4px}
+.fix-body p{font-size:18px;color:var(--ink-soft);line-height:1.5}
+
+.value-card{background:var(--ink);color:var(--paper);border-radius:8px;padding:52px;margin-bottom:28px;position:relative;overflow:hidden}
+.value-card::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 90% 0%,rgba(180,83,9,.16),transparent 55%);pointer-events:none}
+.value-card>*{position:relative;z-index:1}
+.value-card h3{font-family:'Fraunces',serif;font-size:30px;font-weight:340;margin-bottom:30px;color:var(--gold)}
+.v-row{display:flex;justify-content:space-between;align-items:baseline;padding:20px 0;border-bottom:1px solid rgba(243,217,167,.16);gap:20px}
+.v-row:last-child{border-bottom:none;padding-bottom:0}
+.v-label{font-size:19px;color:rgba(245,241,234,.82)}
+.v-val{font-family:'Fraunces',serif;font-size:36px;font-weight:340;white-space:nowrap}
+.v-gap .v-label{color:var(--paper);font-weight:600}
+.v-gap .v-val{color:var(--gold);font-size:46px}
+.disclaimer{background:var(--paper-2);border-left:4px solid var(--accent);padding:24px 28px;font-size:16px;line-height:1.55;color:var(--ink-soft);border-radius:0 6px 6px 0;margin-bottom:52px}
+.disclaimer strong{color:var(--ink)}
+
+.results h2.cta-h{text-align:center}
+.offer-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:8px}
+.offer{background:var(--ink);color:var(--paper);border-radius:8px;padding:40px 34px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.offer::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 100% 0%,rgba(180,83,9,.14),transparent 60%);pointer-events:none}
+.offer>*{position:relative;z-index:1}
+.offer-tag{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.offer h3{font-family:'Fraunces',serif;font-size:27px;font-weight:340;margin-bottom:12px;line-height:1.15}
+.offer p{font-size:17px;line-height:1.55;color:rgba(245,241,234,.8);margin-bottom:26px;flex:1}
+
+footer.site-foot{background:var(--ink);color:var(--paper);padding:56px 0 40px;text-align:center}
+footer.site-foot .sf-logo{font-family:'Fraunces',serif;font-weight:600;font-size:24px;margin-bottom:12px}
+footer.site-foot .sf-logo .dot{color:var(--gold)}
+footer.site-foot .sf-logo .tf{color:var(--accent)}
+footer.site-foot .sf-line{font-size:16px;color:rgba(245,241,234,.7);margin-bottom:22px}
+footer.site-foot .sf-links{display:flex;gap:24px;justify-content:center;flex-wrap:wrap;font-size:14px;margin-bottom:24px}
+footer.site-foot .sf-links a{color:rgba(245,241,234,.85);text-decoration:none}
+footer.site-foot .sf-links a:hover{color:var(--gold)}
+footer.site-foot .sf-copy{font-size:13px;color:rgba(245,241,234,.45)}
+
+.cap{background:var(--ink);color:var(--paper);border-radius:8px;padding:44px;margin:0 0 56px;position:relative;overflow:hidden}
+.cap::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 90% 0%,rgba(180,83,9,.16),transparent 55%);pointer-events:none}
+.cap>*{position:relative;z-index:1}
+.cap .eyebrow{color:var(--gold)}.cap .eyebrow::before{background:var(--gold)}
+.cap h3{font-family:'Fraunces',serif;font-size:clamp(28px,3.4vw,38px);font-weight:340;letter-spacing:-.02em;line-height:1.12;margin-bottom:12px;text-wrap:balance}
+.cap p{font-size:19px;line-height:1.5;color:rgba(245,241,234,.86);margin-bottom:26px;max-width:600px}
+.cap-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cap-form input{font-family:'Inter',sans-serif;font-size:19px;padding:18px 20px;border:2px solid rgba(243,217,167,.3);border-radius:6px;background:var(--paper);color:var(--ink);min-width:0;width:100%}
+.cap-form input:focus{outline:none;border-color:var(--gold)}
+.cap-form .btn{grid-column:1/-1;justify-content:center;font-size:20px;padding:20px 28px}
+.cap-err{color:var(--gold);font-size:16px;margin-top:14px}
+.cap-err[hidden]{display:none}
+.cap-done{display:none}.cap.done .cap-live{display:none}.cap.done .cap-done{display:block}
+.cap.done p{margin-bottom:0}
+@media(max-width:860px){.cap{padding:32px 24px}.cap-form{grid-template-columns:1fr}}
+.hidden{display:none!important}
+@media(max-width:860px){
+  body{font-size:19px}
+  .value-card{padding:36px 28px}
+  .v-row{flex-direction:column;align-items:flex-start;gap:2px}
+  .v-gap .v-val{font-size:38px}
+  .fixfirst{padding:32px 26px}
+  .offer-grid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<style id="btt-f28">.eyebrow::before,.eyebrow.on-dark::before{content:none;display:none}.btt-brand{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.btt-by{font-size:13px;font-weight:600;letter-spacing:.04em;color:inherit;opacity:.8;text-decoration:none;white-space:nowrap}.btt-by:hover{opacity:1;text-decoration:underline}@media (max-width:420px){.btt-brand{flex-direction:column;gap:0}.btt-by{font-size:12px}}</style>
+<style id="f28-chrome">
+.f28w{max-width:1120px;margin:0 auto;box-sizing:border-box;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+@media (max-width:600px){.f28w{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}}
+header.f28h{border-bottom:1px solid #e2d9cb;background:#f5f1ea;font:500 16px/1.4 'DM Sans',system-ui,sans-serif;position:relative;z-index:60}
+.f28hd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-block:20px}
+.f28logo{font:600 28px 'Fraunces',Georgia,serif;color:#1b2433;text-decoration:none}
+.f28logo span{color:#9a4515;font-style:italic}
+.f28h .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:999px;font:700 15px 'DM Sans',system-ui,sans-serif;text-decoration:none;box-sizing:border-box;background:#9a4515;color:#fff8f0;border:0;letter-spacing:0;text-transform:none;width:auto;box-shadow:none}
+.f28h .btn:hover{background:#7d360f;color:#fff8f0;transform:none}
+.mnav{display:flex;flex-wrap:wrap;align-items:center;gap:22px;font-weight:500}
+.mnav details{position:relative;border:0!important;padding:0!important;margin:0}
+.mnav summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:6px;color:#1b2433;font:500 16px/1.4 'DM Sans',system-ui,sans-serif}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav summary::after{content:"";width:7px;height:7px;border-right:2px solid #9a4515;border-bottom:2px solid #9a4515;transform:rotate(45deg) translateY(-3px)}
+.mnav details[open] summary::after{transform:rotate(-135deg) translateY(-1px)}
+.mnav summary.on{color:#9a4515}
+.mnav summary:focus-visible,.f28h a:focus-visible,.f28f a:focus-visible{outline:3px solid #e8a06a;outline-offset:3px}
+.mnav .menu{position:absolute;top:calc(100% + 12px);left:-14px;z-index:70;min-width:240px;background:#fbf9f5;border:2px solid #e2d9cb;border-radius:16px;padding:10px;box-shadow:0 18px 40px -24px rgba(27,36,51,.4);display:grid;gap:2px}
+.mnav .menu a{display:block;padding:9px 12px;border-radius:10px;color:#1b2433;text-decoration:none;font-weight:500}
+.mnav .menu a:hover,.mnav .menu a[aria-current]{background:#f3e0cf}
+@media (max-width:760px){.mnav{gap:14px 18px}.mnav .menu{position:static;margin-top:8px;box-shadow:none}}
+footer.f28f{border-top:1px solid #2b3850;background:#1b2433;color:#d9dee8;font:400 15px/1.6 'DM Sans',system-ui,sans-serif}
+.f28ft{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;padding-block:36px}
+.f28f a{color:#f5f1ea}
+.f28f .me{display:flex;flex-wrap:wrap;gap:8px 18px}.f28f .me b{color:#f5f1ea}
+</style>
+<style id="mnav-css">
+.mnav{display:flex;flex-wrap:wrap;align-items:center;gap:22px;font-weight:500}
+.mnav details{position:relative;border:0!important;padding:0!important;margin:0}
+.mnav summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:6px;color:#1b2433;font:500 16px/1.4 'DM Sans',system-ui,sans-serif;justify-content:flex-start}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav summary::after{content:""!important;width:7px;height:7px;border-right:2px solid #9a4515;border-bottom:2px solid #9a4515;transform:rotate(45deg) translateY(-3px);font-size:0}
+.mnav details[open] summary::after{transform:rotate(-135deg) translateY(-1px)}
+.mnav summary.on{color:#9a4515}
+.mnav summary:focus-visible{outline:3px solid #e8a06a;outline-offset:3px}
+.mnav .menu{position:absolute;top:calc(100% + 12px);left:-14px;z-index:50;min-width:240px;background:#fbf9f5;border:2px solid #e2d9cb;border-radius:16px;padding:10px;box-shadow:0 18px 40px -24px rgba(27,36,51,.4);display:grid;gap:2px}
+.mnav .menu a{display:block;padding:9px 12px;border-radius:10px;color:#1b2433;text-decoration:none;font-weight:500}
+.mnav .menu a:hover,.mnav .menu a[aria-current]{background:#f3e0cf}
+@media (max-width:760px){.mnav{gap:14px 18px}.mnav .menu{position:static;margin-top:8px;box-shadow:none}}
+</style>
+</head>
+<body>
+
+<header class="f28h"><div class="f28w f28hd">
+  <a href="/" class="f28logo">F28 <span>&amp;</span> Co.</a>
+  <nav class="mnav" aria-label="Main">
+  <details><summary>Our expertise</summary><div class="menu">
+    <a href="/operations/">Operations</a>
+    <a href="/ai-readiness/">AI readiness</a>
+    <a href="/ai-visibility/">AI visibility</a>
+    <a href="/custom-platforms/">Custom platforms</a>
+    <a href="/what-we-cover/succession-exit/">Exit readiness</a>
+    <a href="/built-to-transfer/">Exit-readiness score</a>
+    <a href="/what-we-cover/">All eight areas</a>
+  </div></details>
+  <details><summary>Work with us</summary><div class="menu">
+    <a href="/operations/#assessment">Operational Assessment</a>
+    <a href="/operations/#ways-accelerate">Acceleration</a>
+    <a href="/operations/#ways-transform">Transformation</a>
+    <a href="/operations/fractional-coo/">Fractional COO</a>
+    <a href="https://fallonscott.com/sop-suite.html">SOP Suite</a>
+    <a href="/what-we-cover/">Partner network</a>
+  </div></details>
+  <details><summary>About</summary><div class="menu">
+    <a href="/our-story/">Our story</a>
+    <a href="/team/">Our team</a>
+    <a href="https://fallonscott.com">Meet Fallon</a>
+    <a href="/insights/">Insights and resources</a>
+  </div></details>
+  <a href="https://calendly.com/28co/discovery" class="btn btn-amber" style="min-height:44px;padding:0 20px;font-size:15px" target="_blank" rel="noopener">Book a discovery call</a>
+</nav>
+</div></header>
+
+<!-- INTRO -->
+<section class="intro" id="intro">
+  <div class="narrow">
+    <div class="eyebrow center">The Full Assessment</div>
+    <h1>The Exit-Readiness Assessment</h1>
+    <p class="lede">Twenty-five questions across the five areas a buyer or successor actually evaluates. At the end you get a score out of 100, a breakdown by area, and what to fix first.</p>
+    <div class="intro-meta">
+      <span class="chip">5 sections</span>
+      <span class="chip">25 questions</span>
+      <span class="chip">Scored /100</span>
+      <span class="chip">No email required</span>
+    </div>
+    <a href="#" class="btn" id="startBtn">Begin the assessment <span class="arrow">&rarr;</span></a>
+    <div class="btn-note">Answer honestly. This only helps you if it's true.</div>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section class="quiz hidden" id="quiz">
+  <div class="narrow">
+    <div class="prog-top">
+      <div class="prog-section" id="progSection">Section 1 of 5</div>
+      <div class="prog-count" id="progCount">Question 1 of 25</div>
+    </div>
+    <div class="bar"><div class="bar-fill" id="barFill" style="width:0%"></div></div>
+    <div class="seg-row" id="segRow"></div>
+    <div class="q-text" id="qText"></div>
+    <div class="opts" id="opts"></div>
+    <button class="back-link" id="backBtn" hidden>&larr; Previous question</button>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section class="results hidden" id="results">
+  <div class="narrow">
+    <div class="score-head">
+      <div class="eyebrow center">Your Exit-Readiness Score</div>
+      <div><span class="score-num" id="scoreNum">0</span><span class="score-den">/100</span></div>
+    </div>
+    <p class="score-verdict" id="verdict"></p>
+
+    <div class="cap" id="cap">
+      <div class="cap-live">
+        <div class="eyebrow">Your report</div>
+        <h3>Get your report by email.</h3>
+        <p>Your scores, plus the first move for each area. Something you can start on right away.</p>
+        <form class="cap-form" id="capForm">
+          <input name="first_name" placeholder="First name" required autocomplete="given-name" aria-label="First name" />
+          <input type="email" name="email" placeholder="Email" required autocomplete="email" aria-label="Email" />
+          <input name="business" placeholder="Business name (optional)" autocomplete="organization" aria-label="Business name" />
+          <input type="tel" name="phone" placeholder="Phone (optional)" autocomplete="tel" aria-label="Phone" />
+          <p hidden><label>Leave this empty: <input name="bot-field" /></label></p>
+          <button type="submit" class="btn gold">Email me my report <span class="arrow">&rarr;</span></button>
+        </form>
+        <div class="cap-err" id="capErr" hidden>Something went wrong. Email info@f28co.com and I'll get you sorted.</div>
+      </div>
+      <div class="cap-done">
+        <div class="eyebrow">Received</div>
+        <h3>Your report is on the way.</h3>
+        <p>Check your inbox in the next few minutes. If you don't see it, look in spam or promotions.</p>
+      </div>
+    </div>
+
+<h2>Your score, by area</h2>
+    <div class="area-list" id="areaList"></div>
+
+    <div class="fixfirst">
+      <div class="eyebrow">Where to start</div>
+      <h3 id="fixHead">Fix these first.</h3>
+      <div id="fixList"></div>
+    </div>
+
+    <div class="value-card">
+      <h3>What this could mean for value</h3>
+      <div class="v-row">
+        <div class="v-label">Illustrative value today</div>
+        <div class="v-val" id="valNow">&mdash;</div>
+      </div>
+      <div class="v-row">
+        <div class="v-label">Potential value after reducing these risks</div>
+        <div class="v-val" id="valAfter">&mdash;</div>
+      </div>
+      <div class="v-row v-gap">
+        <div class="v-label">The gap you're leaving on the table</div>
+        <div class="v-val" id="valGap">&mdash;</div>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <strong>This is an educational estimate, not a formal valuation or appraisal.</strong> Multiples vary by industry, earnings quality, company size, and market conditions. Most small businesses are valued on adjusted earnings, not revenue. An Operational Assessment is where these numbers get pinned down.
+    </div>
+
+    <h2 class="cta-h">Now, close the gap.</h2>
+    <div class="offer-grid">
+      <div class="offer">
+        <div class="offer-tag">Most common</div>
+        <h3>Operational Assessment</h3>
+        <p>We go deep on the areas hurting your score and hand you a prioritized plan for what to fix, and in what order.</p>
+        <a href="https://calendly.com/28co/discovery" target="_blank" rel="noopener" class="btn block gold">Book a discovery call</a>
+      </div>
+      <div class="offer">
+        <div class="offer-tag">Done for you</div>
+        <h3>Build an exit-ready business</h3>
+        <p>Our team reduces owner and key-person dependency, documents what only your people know, and builds the systems that let it run without you.</p>
+        <a href="https://calendly.com/28co/discovery" target="_blank" rel="noopener" class="btn block gold">Book a call</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<form name="exit-readiness" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input name="first_name" />
+  <input name="email" />
+  <input name="business" />
+  <input name="phone" />
+  <input name="source" />
+  <input name="industry" />
+  <input name="revenue_band" />
+  <input name="profit_band" />
+  <input name="total_score" />
+  <input name="score_dependency" />
+  <input name="score_systems" />
+  <input name="score_revenue" />
+  <input name="score_financial" />
+  <input name="score_customers" />
+  <input name="top_fixes" />
+  <input name="answers" />
+  <input name="page_url" />
+  <input name="bot-field" />
+  <textarea name="answers_long"></textarea>
+</form>
+
+<footer class="f28f"><div class="f28w f28ft">
+  <div>© 2026 F28 &amp; Co. · The operations consulting firm founded and led by Fallon Scott, CPA<br><a href="mailto:info@f28co.com">info@f28co.com</a></div>
+  <div class="me"><b>Fallon Scott:</b><a href="https://fallonscott.com/speaking.html">Book Fallon to speak</a><a href="https://fallonscottco.substack.com" target="_blank" rel="noopener">Read her writing</a><a href="https://fallonscott.com/resources.html">Resources</a><a href="https://fallonscott.com">fallonscott.com</a></div>
+</div></footer>
+
+<script>
+// Context (unscored) used only for the value estimate.
+const EARN_MID = [75000, 175000, 375000, 650000];
+const contextQ = [
+  {q:"First, what was your approximate owner profit last year, after paying yourself?",
+   sub:"Your best estimate is fine. This is only used to illustrate value, and nothing is saved.",
+   a:["Under $100K","$100K to $250K","$250K to $500K","Over $500K"]}
+];
+
+// 5 areas x 5 questions. Each option scored 0..3; area scaled to /20; total /100.
+const AREAS = [
+  {key:"dep", name:"Owner & key-person dependency", desc:"How much runs through you and a few key people",
+   fix:"Get what lives in your head, and your key people's heads, into documented systems. This is the single biggest lever on both your freedom and your price.",
+   qs:[
+    {q:"If you stepped away for 30 days with no contact, the business would...", a:[["Fall apart",0],["Struggle badly",1],["Run with some gaps",2],["Run smoothly",3]]},
+    {q:"Day-to-day decisions get made...", a:[["Only by me",0],["Mostly by me",1],["By me and one or two others",2],["By the team, within clear guardrails",3]]},
+    {q:"Your most important customer and vendor relationships are held by...", a:[["Only me",0],["Me and maybe one person",1],["A few people",2],["The company, documented and shared",3]]},
+    {q:"If your most knowledgeable employee quit tomorrow, what they know is...", a:[["Only in their head",0],["Mostly in their head",1],["Partly written down",2],["Fully documented and shared",3]]},
+    {q:"Your role in the business today is best described as...", a:[["I do the work",0],["I run everything day to day",1],["I manage the managers",2],["I set direction, the team runs it",3]]}
+   ]},
+  {key:"sys", name:"Systems & documentation", desc:"How much of the business is written down and transferable",
+   fix:"Document your core processes and build a real onboarding system, so the work stops depending on any one person being in the room.",
+   qs:[
+    {q:"Your core processes, how the work actually gets done, are...", a:[["All in my head",0],["A few scattered notes",1],["Mostly documented",2],["Fully documented SOPs",3]]},
+    {q:"A new hire in a key role gets up to speed through...", a:[["Me, over months",0],["Shadowing someone",1],["Some written material",2],["A real onboarding system",3]]},
+    {q:"The tools and software that run your business are...", a:[["Known only to me",0],["Known to a couple people",1],["Mostly documented",2],["Documented, with access mapped",3]]},
+    {q:"If you handed the whole operation to a manager next month, a written playbook exists for...", a:[["Almost nothing",0],["A few things",1],["Most of it",2],["Essentially all of it",3]]},
+    {q:"Roles and who-owns-what are...", a:[["Unwritten, we just know",0],["Loosely defined",1],["Mostly defined",2],["Clearly documented, with accountability",3]]}
+   ]},
+  {key:"rev", name:"Revenue quality", desc:"How dependable and diversified the money is",
+   fix:"Reduce customer concentration and grow recurring, contracted revenue, the kind a buyer can count on continuing after you're gone.",
+   qs:[
+    {q:"Your single largest customer is what share of revenue?", a:[["More than half",0],["About a third",1],["Around 10 to 20%",2],["Under 10%",3]]},
+    {q:"How much of your revenue is recurring or under contract?", a:[["Almost none",0],["Some of it",1],["About half",2],["Most of it",3]]},
+    {q:"Your top five customers together make up...", a:[["Nearly all revenue",0],["Most of it",1],["About half",2],["A modest share",3]]},
+    {q:"Month to month, your revenue is...", a:[["Very unpredictable",0],["Swings a lot",1],["Mostly steady",2],["Predictable and forecasted",3]]},
+    {q:"New customers mostly come from...", a:[["Me, personally",0],["Referrals I drive",1],["A mix of sources",2],["Repeatable marketing and sales that runs without me",3]]}
+   ]},
+  {key:"fin", name:"Financial readiness", desc:"How clean and trustworthy the books are",
+   fix:"Get your books clean, current, and separated from personal finances, so a buyer's accountant sees a business worth trusting.",
+   qs:[
+    {q:"Your books are...", a:[["Behind or messy",0],["In need of work",1],["Mostly clean",2],["Clean and current",3]]},
+    {q:"You can produce a profit-and-loss statement and balance sheet...", a:[["Not easily",0],["With real effort",1],["Within a few days",2],["Anytime, on demand",3]]},
+    {q:"Your business and personal finances are...", a:[["Mixed together",0],["Mostly separate",1],["Separate",2],["Cleanly separated, with clear add-backs",3]]},
+    {q:"You know your true owner profit (your adjusted earnings)...", a:[["Not really",0],["Roughly",1],["Fairly well",2],["Precisely, and documented",3]]},
+    {q:"If a buyer's accountant reviewed your numbers tomorrow, they'd be...", a:[["A red flag",0],["A lot of questions",1],["Mostly fine",2],["Audit-ready",3]]}
+   ]},
+  {key:"cust", name:"Customers & growth", desc:"Whether demand exists without you personally selling",
+   fix:"Build marketing and customer systems that generate demand without you, so the pipeline doesn't leave when you do.",
+   qs:[
+    {q:"Your brand and reputation live with...", a:[["Me, personally",0],["Mostly me",1],["Me and the company",2],["The company itself",3]]},
+    {q:"Your pipeline of future work is...", a:[["Unknown",0],["A rough sense",1],["Tracked loosely",2],["Tracked and forecasted",3]]},
+    {q:"Marketing that brings in leads runs...", a:[["Only when I do it",0],["Mostly on me",1],["Partly systematized",2],["Systematized, without me",3]]},
+    {q:"Customer relationships and history are stored...", a:[["In my head or phone",0],["Scattered around",1],["Partly in a shared system",2],["In a CRM the team uses",3]]},
+    {q:"If you stopped selling personally for 90 days, new business would...", a:[["Stop",0],["Drop sharply",1],["Dip",2],["Keep coming",3]]}
+   ]}
+];
+
+// Flatten to a single sequence: context first, then all scored questions.
+const FLOW = [];
+contextQ.forEach((c,ci)=>FLOW.push({type:'ctx',ci,q:c.q,sub:c.sub,a:c.a}));
+AREAS.forEach((area,ai)=>area.qs.forEach((qq,qi)=>FLOW.push({type:'score',ai,qi,area,q:qq.q,a:qq.a})));
+
+const TOTAL_SCORED = AREAS.length * 5;
+let step = 0;
+const ctxAns = new Array(contextQ.length).fill(null);
+const scores = AREAS.map(()=>new Array(5).fill(null));
+
+const el = id => document.getElementById(id);
+const segRow = el('segRow');
+AREAS.forEach(()=>{const s=document.createElement('div');s.className='seg';segRow.appendChild(s);});
+
+el('startBtn').addEventListener('click', function(e){
+  e.preventDefault();
+  el('intro').classList.add('hidden');
+  el('quiz').classList.remove('hidden');
+  render();
+  el('quiz').scrollIntoView({block:'start'});
+});
+
+function scoredIndex(){ // 0-based index among scored questions, or -1 if on context
+  const item = FLOW[step];
+  if(item.type!=='ctx'){ return item.ai*5 + item.qi; }
+  return -1;
+}
+
+function render(){
+  const item = FLOW[step];
+  const si = scoredIndex();
+
+  if(item.type==='ctx'){
+    el('progSection').textContent = 'About your business';
+    el('progCount').textContent = 'Before we start';
+    el('barFill').style.width = '0%';
+  } else {
+    el('progSection').textContent = 'Section '+(item.ai+1)+' of 5 · '+item.area.name;
+    el('progCount').textContent = 'Question '+(si+1)+' of '+TOTAL_SCORED;
+    el('barFill').style.width = ((si+1)/TOTAL_SCORED*100)+'%';
+  }
+
+  Array.from(segRow.children).forEach((s,idx)=>{
+    s.className='seg';
+    if(item.type==='score'){
+      if(idx<item.ai) s.classList.add('done');
+      else if(idx===item.ai) s.classList.add('active');
+    }
+  });
+
+  el('qText').textContent = item.q;
+  el('backBtn').hidden = step===0;
+
+  const opts = el('opts');
+  opts.innerHTML='';
+  item.a.forEach((raw, idx)=>{
+    const label = Array.isArray(raw)? raw[0] : raw;
+    const val = Array.isArray(raw)? raw[1] : idx; // scored: points; context: index
+    const b=document.createElement('button');
+    b.className='opt';
+    b.textContent=label;
+    b.onclick=()=>choose(val);
+    opts.appendChild(b);
+  });
+}
+
+function choose(val){
+  const item = FLOW[step];
+  if(item.type==='ctx'){ ctxAns[item.ci] = val; }
+  else { scores[item.ai][item.qi] = val; }
+  if(step < FLOW.length-1){ step++; render(); }
+  else finish();
+}
+
+el('backBtn').onclick=()=>{ if(step>0){ step--; render(); } };
+
+function pill(ratio){
+  if(ratio<=0.34) return {cls:'pill-high',txt:'High risk'};
+  if(ratio<=0.67) return {cls:'pill-mod',txt:'Moderate'};
+  return {cls:'pill-good',txt:'Strong'};
+}
+function fillColor(ratio){
+  if(ratio<=0.34) return 'var(--red)';
+  if(ratio<=0.67) return 'var(--amber-warn)';
+  return 'var(--green)';
+}
+const fmtK = n=>'$'+Math.round(n/1000)+'K';
+const fmtM = n=> n>=1000000 ? '$'+(n/1000000).toFixed(1)+'M' : fmtK(n);
+
+function finish(){
+  // per-area score out of 20
+  const areaScores = scores.map(arr=>{
+    const raw = arr.reduce((a,b)=>a+(b||0),0); // 0..15
+    return raw*(20/15); // 0..20
+  });
+  const total = Math.round(areaScores.reduce((a,b)=>a+b,0)); // 0..100
+  el('scoreNum').textContent = total;
+
+  let verdict;
+  if(total<40) verdict = "Right now, this business would be very hard for anyone else to run, buy, or take over. The good news: every one of these gaps is fixable, and you now know where they are.";
+  else if(total<65) verdict = "There's a real business here, but too much still depends on you and a few key people. Close the gaps below and both your freedom and your value climb.";
+  else if(total<82) verdict = "You're ahead of most owners. A handful of targeted fixes would make this a business a buyer or successor could step straight into.";
+  else verdict = "This is a genuinely transferable business. Keep the systems current, and you can leave on your terms whenever you choose.";
+  el('verdict').textContent = verdict;
+
+  // area breakdown
+  const list = el('areaList');
+  list.innerHTML='';
+  const ranked = [];
+  AREAS.forEach((area,ai)=>{
+    const s20 = areaScores[ai];
+    const ratio = s20/20;
+    ranked.push({ai,ratio,area});
+    const p = pill(ratio);
+    const row=document.createElement('div');
+    row.className='area-row';
+    row.innerHTML =
+      '<div class="area-top"><div class="area-name">'+area.name+'</div>'+
+      '<div class="area-right"><div class="pill '+p.cls+'">'+p.txt+'</div>'+
+      '<div class="area-score">'+Math.round(s20)+'<small>/20</small></div></div></div>'+
+      '<div class="area-desc">'+area.desc+'</div>'+
+      '<div class="area-track"><div class="area-fill" style="width:0%"></div></div>';
+    list.appendChild(row);
+    requestAnimationFrame(()=>{const f=row.querySelector('.area-fill');f.style.width=(ratio*100)+'%';f.style.background=fillColor(ratio);});
+  });
+
+  // fix first: two lowest areas
+  ranked.sort((a,b)=>a.ratio-b.ratio);
+  const worst = ranked.slice(0,2);
+  el('fixHead').textContent = worst.every(w=>w.ratio>0.67) ? 'Keep these sharp.' : 'Fix these first.';
+  const fixList=el('fixList');
+  fixList.innerHTML='';
+  worst.forEach((w,idx)=>{
+    const item=document.createElement('div');
+    item.className='fix-item';
+    item.innerHTML='<div class="fix-rank">0'+(idx+1)+'</div>'+
+      '<div class="fix-body"><h4>'+w.area.name+'</h4><p>'+w.area.fix+'</p></div>';
+    fixList.appendChild(item);
+  });
+
+  // value estimate
+  const earn = EARN_MID[ctxAns[0]!=null?ctxAns[0]:0] || EARN_MID[0];
+  const ratio = total/100;
+  const curMult = 2.0 + ratio*1.6;
+  const potMult = Math.min(curMult+1.4, 5.2);
+  const now = earn*curMult, after = earn*potMult, gap = after-now;
+  el('valNow').textContent = fmtM(now*0.9)+' to '+fmtM(now*1.1);
+  el('valAfter').textContent = fmtM(after*0.9)+' to '+fmtM(after*1.1);
+  el('valGap').textContent = fmtK(gap*0.85)+' to '+fmtK(gap*1.15);
+
+  LEAD = {
+    source:'Full assessment',
+    industry:'', revenue_band:'',
+    profit_band:contextQ[0].a[ctxAns[0]] || '',
+    total_score:total,
+    score_dependency:Math.round(areaScores[0]), score_systems:Math.round(areaScores[1]),
+    score_revenue:Math.round(areaScores[2]), score_financial:Math.round(areaScores[3]), score_customers:Math.round(areaScores[4]),
+    top_fixes:worst.map(w=>w.area.name).join(', '),
+    answers:AREAS.map((ar,ai)=>ar.qs.map((qq,qi)=>qq.q+' '+((qq.a.find(x=>x[1]===scores[ai][qi])||[''])[0])).join('\n')).join('\n')
+  };
+
+  el('quiz').classList.add('hidden');
+  el('results').classList.remove('hidden');
+  window.scrollTo(0,0);
+}
+
+let LEAD={};
+(function(){
+  var f=document.getElementById('capForm'); if(!f) return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!f.checkValidity()){f.reportValidity();return;}
+    var data={'form-name':'exit-readiness'};
+    new FormData(f).forEach(function(v,k){data[k]=v;});
+    Object.assign(data,LEAD,{page_url:location.href});
+    var btn=f.querySelector('button');btn.disabled=true;btn.style.opacity=.6;
+    fetch('/built-to-transfer/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(data).toString()})
+      .then(function(r){if(!r.ok) throw new Error(r.status);document.getElementById('cap').classList.add('done');})
+      .catch(function(){btn.disabled=false;btn.style.opacity='';document.getElementById('capErr').hidden=false;});
+  });
+})();
+
+render();
+</script>
+<script id="mnav-js">
+document.addEventListener('click',function(e){document.querySelectorAll('.mnav details[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});
+document.querySelectorAll('.mnav details').forEach(function(d){d.addEventListener('toggle',function(){if(d.open)document.querySelectorAll('.mnav details[open]').forEach(function(o){if(o!==d)o.removeAttribute('open')})})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.mnav details[open]').forEach(function(d){d.removeAttribute('open');d.querySelector('summary').focus()})});
+</script>
+</body>
+</html>
